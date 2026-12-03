@@ -1,0 +1,17 @@
+﻿{
+    "completed_at":  "2026-09-09T09:15:46.0959497+05:30",
+    "incomplete_duplicate_removed":  true,
+    "complete_endpoint_preserved":  true,
+    "endpoint_copies_after_repair":  1,
+    "administrator_authentication_required":  true,
+    "election_admin_role_required":  true,
+    "database_modified":  false,
+    "registry_rows":  2,
+    "claimed_registry_rows":  2,
+    "ballot_chain_valid":  true,
+    "ballots_checked":  2,
+    "foreign_key_errors":  0,
+    "sqlite_quick_check":  "ok",
+    "backup_root":  "C:\\dev\\securevote-backups\\admin-eligible-get-recovery-20260909-091545",
+    "report_root":  "C:\\dev\\securevote-reports\\admin-eligible-get-recovery-20260909-091545"
+}

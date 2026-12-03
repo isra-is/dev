@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "protectedFilesUnchanged": true,
+  "changedFiles": [
+    "C:\\dev\\backend\\identity_reference_match_service.js",
+    "C:\\dev\\voting-app\\src\\screens\\FaceEnrollmentScreen.js"
+  ],
+  "thresholdsChanged": false,
+  "liveDatabaseOpened": false,
+  "cameraTestPending": true
+}

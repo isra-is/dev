@@ -1,0 +1,18 @@
+{
+    "step":  "3E1",
+    "passed":  true,
+    "installed_at":  "2026-09-09T13:10:22.3669494+05:30",
+    "encrypted_reference_table":  true,
+    "identity_reference_rows_added":  0,
+    "raw_photo_storage":  false,
+    "face_model":  "SECUREVOTE_HUMAN_FACERES_V1",
+    "embedding_dimensions":  1024,
+    "duplicate_reference_blocked":  true,
+    "administrator_authentication_required":  true,
+    "election_admin_role_required":  true,
+    "protected_rows_unchanged":  true,
+    "ballot_chain_valid":  true,
+    "ballots_checked":  2,
+    "foreign_key_errors":  0,
+    "sqlite_quick_check":  "ok"
+}

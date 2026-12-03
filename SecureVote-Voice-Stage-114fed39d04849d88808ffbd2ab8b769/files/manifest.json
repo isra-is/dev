@@ -1,0 +1,32 @@
+[
+  {
+    "path": "App.js",
+    "oldHash": "061d02e37454dac30332040a3e72348c901ec4244a649ba0fb7cca8259db2226",
+    "newHash": "e10c25c486af45815eb7d825f321cd4d8e3ad6657886459b076e220db56b35ac"
+  },
+  {
+    "path": "src/accessibility/AccessibilitySettings.js",
+    "oldHash": "e9236695b9285d57ad5abfdb721c7b4a9cb45b9b58e539eceb4a26aa7fa45947",
+    "newHash": "989acfe5f4080abff748a03a23ddc574c6f4af05cbf0060f571977fc571d54ae"
+  },
+  {
+    "path": "src/accessibility/VoiceCopy.js",
+    "oldHash": null,
+    "newHash": "ee625b17c3c8aa090b3ae588cc0e9f5d0ec5667278cb2e49999f691e53fd2897"
+  },
+  {
+    "path": "src/accessibility/VoiceEngine.js",
+    "oldHash": null,
+    "newHash": "01c58d0179ec431df069875d87ba19d2bcc14fc31c8a39ba23023ed7f3d4e42f"
+  },
+  {
+    "path": "src/screens/CandidatesScreen.js",
+    "oldHash": "7d6452a4d3de627562af8f899334299f34be765fe906963210df790e79d17187",
+    "newHash": "a0142462445384a2595e75a441ad77574c84d66ce716fd6535d73ea9a7375420"
+  },
+  {
+    "path": "src/screens/DashboardScreen.js",
+    "oldHash": "4bece75e62528d55d27607c291eea8c5834037f9783e37a22e4d52887e689d08",
+    "newHash": "4d3eea7c992120b967750d11f525a178f063cfbfa198937efa755555b8624bf3"
+  }
+]

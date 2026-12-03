@@ -1,0 +1,23 @@
+﻿[
+    {
+        "path":  "public/audio/kn-welcome.mp3",
+        "oldHash":  null,
+        "newHash":  "a437cea059857f9d5a407530f9c2a7a9ba0fca0856508ffa8792e274860a198a",
+        "target":  "C:\\dev\\voting-app\\public\\audio\\kn-welcome.mp3",
+        "existed":  false
+    },
+    {
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "oldHash":  "989acfe5f4080abff748a03a23ddc574c6f4af05cbf0060f571977fc571d54ae",
+        "newHash":  "e1b1e2ca4bc005a0c737306962a7b760ba5a7498f20bb2d18824a808a3431e43",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\AccessibilitySettings.js",
+        "existed":  true
+    },
+    {
+        "path":  "src/accessibility/VoiceEngine.js",
+        "oldHash":  "01c58d0179ec431df069875d87ba19d2bcc14fc31c8a39ba23023ed7f3d4e42f",
+        "newHash":  "945edb32793f9cf27590147d414ca3e04886b7a33f85a5c6910ede9d7d931f3e",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\VoiceEngine.js",
+        "existed":  true
+    }
+]

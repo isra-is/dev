@@ -1,0 +1,57 @@
+﻿{
+  "sqliteIntegrityOk": true,
+  "foreignKeysValid": true,
+  "onePersonOneVoteConstraint": true,
+  "ballotPrivacySchema": true,
+  "ballotChain": {
+    "valid": true,
+    "ballotsChecked": 2,
+    "totalBallots": 2,
+    "latestHash": "23de329c26e84cbb1a1c086379c175d6fbbc7fa07a642e046b837d9d4492c524",
+    "failureAtBallotId": null,
+    "reason": null
+  },
+  "auditChain": {
+    "valid": true,
+    "entriesChecked": 22,
+    "failedEntryId": null,
+    "latestHash": "b043826c8e0dc216debcbdbcdae07050b3d55af8360a1e86a5f2b6dc19471871"
+  },
+  "appendOnlyAuditTriggers": true,
+  "voterVerification": {
+    "tableExists": true,
+    "initializationTrigger": true,
+    "missingRecords": 0,
+    "counts": [
+      {
+        "status": "VERIFIED",
+        "count": 2
+      }
+    ]
+  },
+  "passwordStorage": {
+    "invalidVoterHashes": 0,
+    "invalidAdministratorHashes": 0
+  },
+  "otpStorage": {
+    "invalidDigestCount": 0
+  },
+  "electionConsistency": [
+    {
+      "id": 1,
+      "title": "General Election 2026",
+      "status": "ACTIVE",
+      "participation_count": 2,
+      "ballot_count": 2
+    }
+  ],
+  "counts": {
+    "voters": 2,
+    "administrators": 1,
+    "elections": 1,
+    "candidates": 3,
+    "participationRecords": 2,
+    "anonymousBallots": 2,
+    "auditEntries": 22
+  }
+}

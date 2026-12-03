@@ -1,0 +1,30 @@
+﻿[
+    {
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "oldHash":  "e1b1e2ca4bc005a0c737306962a7b760ba5a7498f20bb2d18824a808a3431e43",
+        "newHash":  "34e7d5b596b12b93a722e413c0fb8598914417ce47fb4917dfdb89ea1ca41ee9",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\AccessibilitySettings.js",
+        "existed":  true
+    },
+    {
+        "path":  "src/accessibility/EntryGuide.js",
+        "oldHash":  "823a2993ca8e53df30ce61a9d269bf062e8338e1014ba29ef358d2cf285ede62",
+        "newHash":  "a431aeb5f3174a47589b37645e256e05bed70dc41bc195b4c922e8c5b9836faf",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\EntryGuide.js",
+        "existed":  true
+    },
+    {
+        "path":  "src/accessibility/SpeechTranscript.js",
+        "oldHash":  null,
+        "newHash":  "671798dedf612e680988cb20196b3a03c59ab63a4a6c225cbd1d0bb225286ecb",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\SpeechTranscript.js",
+        "existed":  false
+    },
+    {
+        "path":  "src/accessibility/VoiceEngine.js",
+        "oldHash":  "945edb32793f9cf27590147d414ca3e04886b7a33f85a5c6910ede9d7d931f3e",
+        "newHash":  "fe391c95cea49c6532c6e302d8881287155655eb1e4c318cb0ec8b613453cead",
+        "target":  "C:\\dev\\voting-app\\src\\accessibility\\VoiceEngine.js",
+        "existed":  true
+    }
+]

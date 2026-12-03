@@ -1,0 +1,253 @@
+{
+  "version": "2026-10-10",
+  "files": [
+    {
+      "path": "App.js",
+      "new": "636faead2735190bf3ea9e3e21816986414514681afd299e77ef7a73ae4aef3a",
+      "payload": "release/App.js",
+      "allowed": [
+        "636faead2735190bf3ea9e3e21816986414514681afd299e77ef7a73ae4aef3a",
+        "7aca814bdd6c8cf39d990a4ff394597f152766b40366f60e79103808403d79a7",
+        "4c30ec0ae38284728d821cac15066bdc0c2a0b34c6065f9cd5d400387b735713"
+      ]
+    },
+    {
+      "path": "src/accessibility/AccessibilitySettings.js",
+      "new": "fe5b83a194c68ca07df4a01398cb084715cbe5cc46bfc583b21289fec9710c26",
+      "payload": "release/src/accessibility/AccessibilitySettings.js",
+      "allowed": [
+        "fe5b83a194c68ca07df4a01398cb084715cbe5cc46bfc583b21289fec9710c26",
+        "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d",
+        "5fa813e1657bcee09477aa44a5a8a6943d19fd603174b246b65837e06ab772fa"
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindCopy.js",
+      "new": "94c5a935914ee4234ca9986b519193d53475d12e6a0b9dbd54f40218e1641871",
+      "payload": "release/src/accessibility/BlindCopy.js",
+      "allowed": [
+        "94c5a935914ee4234ca9986b519193d53475d12e6a0b9dbd54f40218e1641871",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindGestureArea.js",
+      "new": "ef1cb1de6aa6b2430154a743d805efb1b9a8f7b674904905e6be2187cdbc08cd",
+      "payload": "release/src/accessibility/BlindGestureArea.js",
+      "allowed": [
+        "ef1cb1de6aa6b2430154a743d805efb1b9a8f7b674904905e6be2187cdbc08cd",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindGuide.js",
+      "new": "6738e1b45476cfd9898c49c87ccbdfc37a1e4c5c6a4623e74b0af035f6bcfe71",
+      "payload": "release/src/accessibility/BlindGuide.js",
+      "allowed": [
+        "6738e1b45476cfd9898c49c87ccbdfc37a1e4c5c6a4623e74b0af035f6bcfe71",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindModeSetup.js",
+      "new": "75009c4e96c9fc8dc0c2ca1608853e23b8232c05351e0dbecc2ee73baef9fcea",
+      "payload": "release/src/accessibility/BlindModeSetup.js",
+      "allowed": [
+        "75009c4e96c9fc8dc0c2ca1608853e23b8232c05351e0dbecc2ee73baef9fcea",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindPolicy.js",
+      "new": "d766034ae79a1f30759c75a775f990cf4dbf0d6dff91b2a7973a3df2015509a1",
+      "payload": "release/src/accessibility/BlindPolicy.js",
+      "allowed": [
+        "d766034ae79a1f30759c75a775f990cf4dbf0d6dff91b2a7973a3df2015509a1",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/CameraGuidance.js",
+      "new": "fb7d204f387ca7cec90e0086639c39a120e0f5b3876ee43ae64e5da5b2dfc10e",
+      "payload": "release/src/accessibility/CameraGuidance.js",
+      "allowed": [
+        "fb7d204f387ca7cec90e0086639c39a120e0f5b3876ee43ae64e5da5b2dfc10e",
+        "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699",
+        "2d26adbbe524e93d5fb4c5cee43e839970e1923a28a8929cc4cc7f5d6bb6750b"
+      ]
+    },
+    {
+      "path": "src/accessibility/EntryGuide.js",
+      "new": "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad",
+      "payload": "release/src/accessibility/EntryGuide.js",
+      "allowed": [
+        "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad",
+        "cfa298a7a65e1abf192e8b7c237f276027a1953b981b076cb00cf5c4a042c08e"
+      ]
+    },
+    {
+      "path": "src/accessibility/FaceCheckCopy.js",
+      "new": "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+      "payload": "release/src/accessibility/FaceCheckCopy.js",
+      "allowed": [
+        "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/GuideCopy.js",
+      "new": "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+      "payload": "release/src/accessibility/GuideCopy.js",
+      "allowed": [
+        "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+      ]
+    },
+    {
+      "path": "src/accessibility/GuidedFaceCheck.js",
+      "new": "eb3e25723a4e6de0fbd12ff1f936fa5c754a8b2ece25f388458ae20f16d119fa",
+      "payload": "release/src/accessibility/GuidedFaceCheck.js",
+      "allowed": [
+        "eb3e25723a4e6de0fbd12ff1f936fa5c754a8b2ece25f388458ae20f16d119fa",
+        "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+        "4e6851065e22d87f5153aa4b00d4032089a8f5fbc3e05b215f4453fdd089ecc2",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/InPageReading.js",
+      "new": "681654e254e056816b7944766bddef12f93eea4bcfc4bdb1b7909d95206b2a46",
+      "payload": "release/src/accessibility/InPageReading.js",
+      "allowed": [
+        "681654e254e056816b7944766bddef12f93eea4bcfc4bdb1b7909d95206b2a46",
+        "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6",
+        "87f52f7c2305a8fee5cf589afceebb6bc4ee724c39d4a539fadb007770da7681"
+      ]
+    },
+    {
+      "path": "src/accessibility/useBlindMode.js",
+      "new": "e4cc541bba330c89973e71c92de4b5dbbfcbd5c41d65fdd8965c4dbc7292f094",
+      "payload": "release/src/accessibility/useBlindMode.js",
+      "allowed": [
+        "e4cc541bba330c89973e71c92de4b5dbbfcbd5c41d65fdd8965c4dbc7292f094",
+        null
+      ]
+    },
+    {
+      "path": "src/screens/CandidatesScreen.js",
+      "new": "257650f2edbf35cd96fcd1c9f084ec6f77c2a343a3ebdfd3f644e3fb59b9db55",
+      "payload": "release/src/screens/CandidatesScreen.js",
+      "allowed": [
+        "257650f2edbf35cd96fcd1c9f084ec6f77c2a343a3ebdfd3f644e3fb59b9db55",
+        "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6",
+        "b267865e4e7d5d0bca1b03072e76f7f9f4ff605b71db189dca5b37cae5574fd9"
+      ]
+    },
+    {
+      "path": "src/screens/FaceEnrollmentScreen.js",
+      "new": "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+      "payload": "release/src/screens/FaceEnrollmentScreen.js",
+      "allowed": [
+        "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+        "f8237634a92329a4021cd12bdb08a26e152aa78bf79c8b7e6f7d3982df343034"
+      ]
+    },
+    {
+      "path": "src/screens/LoginScreen.js",
+      "new": "ee1d4ffbafb14c365d6831a3f0775bd3ed8195c265457924e8e41b5935824f5c",
+      "payload": "release/src/screens/LoginScreen.js",
+      "allowed": [
+        "ee1d4ffbafb14c365d6831a3f0775bd3ed8195c265457924e8e41b5935824f5c",
+        "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d"
+      ]
+    },
+    {
+      "path": "src/screens/RegisterScreen.js",
+      "new": "5caf727253a5f5cfd91807d5bafc8b8898ffb03460a6c89fa8d9289414eb6202",
+      "payload": "release/src/screens/RegisterScreen.js",
+      "allowed": [
+        "5caf727253a5f5cfd91807d5bafc8b8898ffb03460a6c89fa8d9289414eb6202",
+        "96c030b040f4e3beaa37ee52ee91061fa632faf3a7142dd3a8819f71fd6fb432"
+      ]
+    },
+    {
+      "path": "src/screens/ReviewVoteScreen.js",
+      "variants": [
+        {
+          "old": "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70",
+          "new": "a25af1e36e889c5e0f3db71f4f199ff1dc737d38343a51cc24c5289d516ab54e",
+          "payload": "variants/67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70/ReviewVoteScreen.js"
+        },
+        {
+          "old": "1abea77b42d32eb9d8487ed8618bd54de0ecb0c014e819bc9d9c15404cc9e1b6",
+          "new": "b49314498345b87ab96e25c8c867de837584cc21fa6dc73138286b7eb5165770",
+          "payload": "variants/1abea77b42d32eb9d8487ed8618bd54de0ecb0c014e819bc9d9c15404cc9e1b6/ReviewVoteScreen.js"
+        },
+        {
+          "old": "8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68",
+          "new": "454b381e83df9897c775bd86175a016e5750487b1e241b33a2fa25e671aaf3e4",
+          "payload": "variants/8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68/ReviewVoteScreen.js"
+        }
+      ]
+    },
+    {
+      "path": "src/security/FaceCheckPolicy.js",
+      "new": "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+      "payload": "release/src/security/FaceCheckPolicy.js",
+      "allowed": [
+        "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+        null
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "path": "src/accessibility/VoiceEngine.js",
+      "allowed": [
+        "fe391c95cea49c6532c6e302d8881287155655eb1e4c318cb0ec8b613453cead"
+      ]
+    },
+    {
+      "path": "src/accessibility/VoiceCopy.js",
+      "allowed": [
+        "ee625b17c3c8aa090b3ae588cc0e9f5d0ec5667278cb2e49999f691e53fd2897"
+      ]
+    },
+    {
+      "path": "src/i18n/SecureVoteI18n.js",
+      "allowed": [
+        "e0847a7141c293bbb56938ea2805d904b5133b7806230fd49af7b18b6231c480"
+      ]
+    },
+    {
+      "path": "src/security/FaceCaptureV2.js",
+      "allowed": [
+        "cb8948c6894da290c975d8408165972ec75725bff1c14724072a21ed7ea50011"
+      ]
+    },
+    {
+      "path": "src/screens/DashboardScreen.js",
+      "allowed": [
+        "f9c1f03d0182d44c0bf66d283b39fde5f4799f30f687ee7f3ddce6c58a01b1fd"
+      ]
+    },
+    {
+      "path": "src/screens/ResultsScreen.js",
+      "allowed": [
+        "26529b77aacd3dbbb542bede847a086c989876816e98ff20a767b436886e3f6c"
+      ]
+    },
+    {
+      "path": "src/security/SecureVotingSession.js",
+      "allowed": [
+        "a73e2860960a658b30e586094699519f47ea12004797ab1719f665b1e5235538",
+        "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391"
+      ]
+    },
+    {
+      "path": "src/security/VotingCameraGuard.js",
+      "allowed": [
+        "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2"
+      ]
+    }
+  ]
+}

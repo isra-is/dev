@@ -1,0 +1,51 @@
+{
+  "version": "2026-10-11-login-trial",
+  "files": [
+    {
+      "path": "src/accessibility/BlindLoginTrial.js",
+      "new": "1a9bb37f544a60b107a9e215173c3ca11183a3c7a3b43d2272ce9341068b1350",
+      "allowed": [
+        "1a9bb37f544a60b107a9e215173c3ca11183a3c7a3b43d2272ce9341068b1350",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/BlindLoginTrialCopy.js",
+      "new": "2990a345da29f2587d29e0112208c04ef1d9310962122624a43f59ff5193b34e",
+      "allowed": [
+        "2990a345da29f2587d29e0112208c04ef1d9310962122624a43f59ff5193b34e",
+        null
+      ]
+    },
+    {
+      "path": "src/screens/LoginScreen.js",
+      "new": "6ecc69c0adf1b287ce019f970034474b3b90300aa1782ff64254c55e44e48962",
+      "allowed": [
+        "6ecc69c0adf1b287ce019f970034474b3b90300aa1782ff64254c55e44e48962",
+        "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d"
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "path": "src/accessibility/AccessibilitySettings.js",
+      "allowed": [
+        "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d",
+        "5fa813e1657bcee09477aa44a5a8a6943d19fd603174b246b65837e06ab772fa"
+      ]
+    },
+    {
+      "path": "src/accessibility/InPageReading.js",
+      "allowed": [
+        "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6",
+        "87f52f7c2305a8fee5cf589afceebb6bc4ee724c39d4a539fadb007770da7681"
+      ]
+    },
+    {
+      "path": "src/i18n/SecureVoteI18n.js",
+      "allowed": [
+        "e0847a7141c293bbb56938ea2805d904b5133b7806230fd49af7b18b6231c480"
+      ]
+    }
+  ]
+}

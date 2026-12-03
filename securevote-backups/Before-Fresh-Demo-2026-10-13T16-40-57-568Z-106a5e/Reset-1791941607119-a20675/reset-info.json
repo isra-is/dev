@@ -1,0 +1,14 @@
+{
+  "preparedAt": "2026-10-14T01:33:27.134Z",
+  "archivedDatabaseSha256": "918801fe858d96ec8f97acc51137db8032df1e223ae134f881f7da868074ded7",
+  "counts": {
+    "administrators": 1,
+    "voters": 0,
+    "elections": 0,
+    "ballots": 0,
+    "eligible_voters": 0,
+    "voter_face_enrollments": 0
+  },
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deploymentTransactionHash": "0x4e8d7534ca7639adba45d144c41f93fb74506b0b81bf45acf4521f3baa41f73f"
+}

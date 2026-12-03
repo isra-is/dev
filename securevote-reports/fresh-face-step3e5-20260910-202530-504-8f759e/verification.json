@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "protectedFilesUnchanged": true,
+  "changedFiles": [
+    "C:\\dev\\voting-app\\src\\screens\\FaceEnrollmentScreen.js",
+    "C:\\dev\\voting-app\\src\\screens\\AdminEligibleVotersScreen.js"
+  ],
+  "thresholdsChanged": false,
+  "liveDatabaseOpened": false,
+  "cameraTestPending": true
+}

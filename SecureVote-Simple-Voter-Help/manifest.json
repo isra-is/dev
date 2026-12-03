@@ -1,0 +1,277 @@
+{
+  "version": "2026-10-11",
+  "files": [
+    {
+      "path": "App.js",
+      "new": "123cc174062649d67e53b547543e5805689f6b569f971f4567939a4296c1ebc7",
+      "allowed": [
+        "123cc174062649d67e53b547543e5805689f6b569f971f4567939a4296c1ebc7",
+        "7aca814bdd6c8cf39d990a4ff394597f152766b40366f60e79103808403d79a7",
+        "4c30ec0ae38284728d821cac15066bdc0c2a0b34c6065f9cd5d400387b735713"
+      ]
+    },
+    {
+      "path": "public/tutorial/candidates.mp4",
+      "new": "a01360175b2b0dd2f4c34c1f20ed1adc52b1e5b44060d6e868cdae349716349e",
+      "allowed": [
+        "a01360175b2b0dd2f4c34c1f20ed1adc52b1e5b44060d6e868cdae349716349e",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/face.mp4",
+      "new": "aae36a979120c9aea000f263834287bcf5246ebfb88d12d19cceca547fabb7a2",
+      "allowed": [
+        "aae36a979120c9aea000f263834287bcf5246ebfb88d12d19cceca547fabb7a2",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/login.mp4",
+      "new": "e49756539ccb8da3ae8e48d461a09a73a30ed0463a1763929e7ea911defc3367",
+      "allowed": [
+        "e49756539ccb8da3ae8e48d461a09a73a30ed0463a1763929e7ea911defc3367",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/otp.mp4",
+      "new": "774b79fc9108d5545b3cdda9dd0bff4960da3df277fa1aec0c3b1b78858ab8d5",
+      "allowed": [
+        "774b79fc9108d5545b3cdda9dd0bff4960da3df277fa1aec0c3b1b78858ab8d5",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/receipt.mp4",
+      "new": "ecbebbfd412da1b8c6f51184c05585064ab9cc27043dbf33052dcf5bcb428ab2",
+      "allowed": [
+        "ecbebbfd412da1b8c6f51184c05585064ab9cc27043dbf33052dcf5bcb428ab2",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/register.mp4",
+      "new": "91f6b2b9561678ef8502634798483a3ed7cb220c37e0d8a998bad9183039b1ff",
+      "allowed": [
+        "91f6b2b9561678ef8502634798483a3ed7cb220c37e0d8a998bad9183039b1ff",
+        null
+      ]
+    },
+    {
+      "path": "public/tutorial/review.mp4",
+      "new": "3ea57118a3dd613f0528b75421f1bb0428fef64e04ed0408d8196375296205e3",
+      "allowed": [
+        "3ea57118a3dd613f0528b75421f1bb0428fef64e04ed0408d8196375296205e3",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/AccessibilitySettings.js",
+      "new": "ffa36bf9175d2594e92ece6f4986fb39b79318e3dbffd0a36dd50fa52d0ef2ab",
+      "allowed": [
+        "ffa36bf9175d2594e92ece6f4986fb39b79318e3dbffd0a36dd50fa52d0ef2ab",
+        "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d",
+        "5fa813e1657bcee09477aa44a5a8a6943d19fd603174b246b65837e06ab772fa"
+      ]
+    },
+    {
+      "path": "src/accessibility/CameraGuidance.js",
+      "new": "f93646fe596be6b24aa89615d8b52725bbd7bd8391d008750cf72f8495210f1f",
+      "allowed": [
+        "f93646fe596be6b24aa89615d8b52725bbd7bd8391d008750cf72f8495210f1f",
+        "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699",
+        "2d26adbbe524e93d5fb4c5cee43e839970e1923a28a8929cc4cc7f5d6bb6750b"
+      ]
+    },
+    {
+      "path": "src/accessibility/EntryGuide.js",
+      "new": "cfa298a7a65e1abf192e8b7c237f276027a1953b981b076cb00cf5c4a042c08e",
+      "allowed": [
+        "cfa298a7a65e1abf192e8b7c237f276027a1953b981b076cb00cf5c4a042c08e",
+        "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad"
+      ]
+    },
+    {
+      "path": "src/accessibility/FaceCheckCopy.js",
+      "new": "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+      "allowed": [
+        "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/GuideCopy.js",
+      "new": "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+      "allowed": [
+        "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+      ]
+    },
+    {
+      "path": "src/accessibility/GuidedFaceCheck.js",
+      "new": "4b3b5c41e945427f97c3c7a9e8f959669da99665c59e747b665f75d4fd5199ec",
+      "allowed": [
+        "4b3b5c41e945427f97c3c7a9e8f959669da99665c59e747b665f75d4fd5199ec",
+        "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+        "4e6851065e22d87f5153aa4b00d4032089a8f5fbc3e05b215f4453fdd089ecc2",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/InPageReading.js",
+      "new": "0ca1fc6378431466327970a9edd07a0aeb84adde1de7432bf42bfd2760d8815c",
+      "allowed": [
+        "0ca1fc6378431466327970a9edd07a0aeb84adde1de7432bf42bfd2760d8815c",
+        "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6",
+        "87f52f7c2305a8fee5cf589afceebb6bc4ee724c39d4a539fadb007770da7681"
+      ]
+    },
+    {
+      "path": "src/accessibility/NarrationPlan.js",
+      "new": "494aa9cef3dc6044d9eb5d4d2125cc1fa83249ed176de73cc977f2471530d2d4",
+      "allowed": [
+        "494aa9cef3dc6044d9eb5d4d2125cc1fa83249ed176de73cc977f2471530d2d4",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/SimpleHelpCopy.js",
+      "new": "b146b4b097a51ddf80ccc930a5d2ab00ea7e067c7a4d40ab96d29c9cd5f0be60",
+      "allowed": [
+        "b146b4b097a51ddf80ccc930a5d2ab00ea7e067c7a4d40ab96d29c9cd5f0be60",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/SimpleHelpPanel.js",
+      "new": "7e8487b5bba7333b6a51172e3843554fd6610a9d7c9839071c34cc88dfcc0552",
+      "allowed": [
+        "7e8487b5bba7333b6a51172e3843554fd6610a9d7c9839071c34cc88dfcc0552",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/VoiceEngine.js",
+      "new": "0fbbca7103d4b39bcc97ad153f2a96a592dd60a4e8a1e1a7df19edd839a20374",
+      "allowed": [
+        "0fbbca7103d4b39bcc97ad153f2a96a592dd60a4e8a1e1a7df19edd839a20374",
+        "fe391c95cea49c6532c6e302d8881287155655eb1e4c318cb0ec8b613453cead"
+      ]
+    },
+    {
+      "path": "src/accessibility/VoterAssistanceCopy.js",
+      "new": "8ff59537473c7992cb18b7dc7efef30aa3c1ee915d6113848fcf4b50af302013",
+      "allowed": [
+        "8ff59537473c7992cb18b7dc7efef30aa3c1ee915d6113848fcf4b50af302013",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/VoterAssistancePolicy.js",
+      "new": "c4cc926bf1d208197549ea9a439a89d532b9b4d3a6338868d414c1f5b6391555",
+      "allowed": [
+        "c4cc926bf1d208197549ea9a439a89d532b9b4d3a6338868d414c1f5b6391555",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/useVoterAssistance.js",
+      "new": "1cdf6022c4610ac813283d6fd47f228ab928875caa1cec5cf5d1af44fce8115f",
+      "allowed": [
+        "1cdf6022c4610ac813283d6fd47f228ab928875caa1cec5cf5d1af44fce8115f",
+        null
+      ]
+    },
+    {
+      "path": "src/screens/CandidatesScreen.js",
+      "new": "b267865e4e7d5d0bca1b03072e76f7f9f4ff605b71db189dca5b37cae5574fd9",
+      "allowed": [
+        "b267865e4e7d5d0bca1b03072e76f7f9f4ff605b71db189dca5b37cae5574fd9",
+        "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6"
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "path": "src/accessibility/VoiceCopy.js",
+      "allowed": [
+        "ee625b17c3c8aa090b3ae588cc0e9f5d0ec5667278cb2e49999f691e53fd2897"
+      ]
+    },
+    {
+      "path": "src/i18n/SecureVoteI18n.js",
+      "allowed": [
+        "e0847a7141c293bbb56938ea2805d904b5133b7806230fd49af7b18b6231c480"
+      ]
+    },
+    {
+      "path": "src/security/FaceCaptureV2.js",
+      "allowed": [
+        "cb8948c6894da290c975d8408165972ec75725bff1c14724072a21ed7ea50011"
+      ]
+    },
+    {
+      "path": "src/screens/LoginScreen.js",
+      "allowed": [
+        "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d"
+      ]
+    },
+    {
+      "path": "src/screens/RegisterScreen.js",
+      "allowed": [
+        "96c030b040f4e3beaa37ee52ee91061fa632faf3a7142dd3a8819f71fd6fb432"
+      ]
+    },
+    {
+      "path": "src/screens/DashboardScreen.js",
+      "allowed": [
+        "f9c1f03d0182d44c0bf66d283b39fde5f4799f30f687ee7f3ddce6c58a01b1fd"
+      ]
+    },
+    {
+      "path": "src/screens/ResultsScreen.js",
+      "allowed": [
+        "26529b77aacd3dbbb542bede847a086c989876816e98ff20a767b436886e3f6c"
+      ]
+    },
+    {
+      "path": "src/security/SecureVotingSession.js",
+      "allowed": [
+        "a73e2860960a658b30e586094699519f47ea12004797ab1719f665b1e5235538",
+        "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391"
+      ]
+    },
+    {
+      "path": "src/security/VotingCameraGuard.js",
+      "allowed": [
+        "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2"
+      ]
+    },
+    {
+      "path": "src/screens/ReviewVoteScreen.js",
+      "allowed": [
+        "0ee571cda027e7f895a5ef10142f8526a2ac1937652ffc0b1e7c14a233216f18",
+        "1abea77b42d32eb9d8487ed8618bd54de0ecb0c014e819bc9d9c15404cc9e1b6",
+        "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70",
+        "71947eb9781291ba6d3afa4fc6a141109da9cdcdb3db5f04da7fa0a294cb8f59",
+        "8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68",
+        "b5d488c95efe0f37fb0d15d1c1f3d9760ec576ad7967d7515de39b56bb1bd2c3",
+        "bca3b432a499e8b2911b526acdac200b2193587acb4494bf521131e96b94c1ee",
+        "c1f126f77f9aa6c315521feb8a8426acfabb1b511faa1fd6f2cec8bb3583ca04",
+        "cd297b5bcca953fa5ddc310b295171d4e3e58a5d94b709d43a885886c005e80c"
+      ]
+    },
+    {
+      "path": "src/screens/FaceEnrollmentScreen.js",
+      "allowed": [
+        "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685"
+      ]
+    },
+    {
+      "path": "src/security/FaceCheckPolicy.js",
+      "allowed": [
+        "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c"
+      ]
+    }
+  ]
+}

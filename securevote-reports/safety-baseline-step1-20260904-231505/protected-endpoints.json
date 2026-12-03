@@ -1,0 +1,42 @@
+﻿[
+    {
+        "Endpoint":  "/api/me",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/me/elections",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/audit/ballot-chain",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/admin/me",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/admin/security/overview",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/admin/audit?limit=1",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/admin/elections",
+        "StatusCode":  401,
+        "Protected":  true
+    },
+    {
+        "Endpoint":  "/api/admin/voters/verification?status=ALL",
+        "StatusCode":  401,
+        "Protected":  true
+    }
+]

@@ -1,0 +1,17 @@
+﻿{
+    "completed_at":  "2026-09-08T13:51:07.8798729+05:30",
+    "project_root":  "C:\\dev\\voting-app",
+    "repaired_lines":  12,
+    "repaired_files":  [
+                           "src\\screens\\AdminBlockchainScreen.js",
+                           "src\\screens\\AdminDashboardScreen.js",
+                           "src\\screens\\CandidatesScreen.js",
+                           "src\\screens\\RegisterScreen.js"
+                       ],
+    "remaining_corruption_markers":  0,
+    "javascript_syntax_passed":  true,
+    "expo_doctor_passed":  true,
+    "web_export_passed":  true,
+    "backup_root":  "C:\\dev\\securevote-backups\\frontend-utf8-repair-step2a-20260908-135100",
+    "report_root":  "C:\\dev\\securevote-reports\\frontend-utf8-repair-step2a-20260908-135100"
+}

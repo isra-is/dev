@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SecureVote isolated tamper demonstration</title><style>
+  body{font:16px/1.55 system-ui,sans-serif;background:#f4f7fb;color:#132b46;margin:0;padding:32px}
+  main{max-width:1120px;margin:auto}section{background:white;border:1px solid #d2ddec;border-radius:12px;padding:22px;margin:20px 0}
+  h1{font-size:28px}h2{font-size:21px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:13px;text-align:left;border-bottom:1px solid #d2ddec}
+  .table{overflow-x:auto}.good{color:#086f3e;font-weight:bold}.note{background:#fff6df}code{overflow-wrap:anywhere}p{max-width:95ch}
+  @media print{body{background:white;padding:0}section{break-inside:avoid}}
+  </style><main><h1>SecureVote: isolated tamper demonstration</h1>
+  <p>Election 1 · 2026-09-10T15:35:00.468Z · Local development chain 31337</p>
+  <section><h2 class="good">All four expected outcomes confirmed</h2><p>Only temporary, ballot-only databases in memory were modified.
+  The live database was opened read-only. No blockchain transaction was submitted by this test.</p>
+  <p>Live database and WAL content unchanged: <strong>true</strong>.</p></section>
+  <section><div class="table"><table><thead><tr><th>Scenario</th><th>Chain valid</th><th>Root on-chain</th><th>Matches fixed snapshot</th><th>Combined result</th></tr></thead><tbody>
+  <tr><td>Original snapshot</td><td>Yes</td><td>Yes</td><td>Yes</td><td class="good">Original accepted</td></tr><tr><td>Edit ballot data; retain stored hashes</td><td>No</td><td>Yes</td><td>Yes</td><td class="good">Tampering detected</td></tr><tr><td>Edit ballot data and rebuild the hash chain</td><td>Yes</td><td>No</td><td>No</td><td class="good">Tampering detected</td></tr><tr><td>Delete a ballot and rebuild the remaining chain</td><td>Yes</td><td>No</td><td>No</td><td class="good">Tampering detected</td></tr>
+  </tbody></table></div></section>
+  <section class="note"><h2>Why both checks are necessary</h2><p>Changing ballot data without updating its stored hash leaves the stored Merkle root unchanged.
+  The hash-chain check detects this. Rebuilding all the local hashes can make the local chain consistent again, but the root no longer matches the previously anchored baseline.</p>
+  <p>An older, smaller snapshot may legitimately exist on-chain. This test therefore compares against the fixed original snapshot and its count, rather than accepting any historical root.</p>
+  <p>The combined check shown here is in the demonstration. This script does not update the application's existing verification endpoint.</p></section>
+  <section><h2>Evidence</h2><p>Original ballot count: <strong>2</strong></p>
+  <p>Original Merkle root: <code>0xd19ff8202a7b2777227d20c2bc0e4e25f739b40cd9752758086f586b345c9cfa</code></p><p>Contract: <code>0x5FbDB2315678afecb367f032d93F642f64180aa3</code></p>
+  <p>Deployment ID: <code>b3098d2adad3a5a53ed1e3ca971778501fe772a4c2d99884b2f36405a5f3178d</code></p></section>
+  <section><h2>Demonstration limits</h2><p>This is a local Hardhat test, not proof that an entire election is secure. It checks changes relative to an already anchored snapshot.
+  It does not establish original vote legitimacy, prevent every attack, recover deleted data, or provide independent protection if one attacker controls the whole laptop.</p>
+  <p>The copied schema deliberately permits modifications to simulate direct database tampering. No production triggers or protections were removed.</p>
+  <p>Voter identities, contact details, credentials, face templates and candidate choices are not included in this report.</p></section></main></html>

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/accessibility/EntryGuide.js",
+    "oldHash": null,
+    "newHash": "823a2993ca8e53df30ce61a9d269bf062e8338e1014ba29ef358d2cf285ede62"
+  },
+  {
+    "path": "src/accessibility/EntryGuideCopy.js",
+    "oldHash": null,
+    "newHash": "85abe678f47faa947865d3b511d92fbcad57affc9e10a49d9b2f4626c4d566d4"
+  },
+  {
+    "path": "src/screens/LoginScreen.js",
+    "oldHash": "57650a43de5b9923b143461307c2b9f9e7b5420ce5bf5c11e98fa32273f2977f",
+    "newHash": "fc3de4210554ab3db3c8df9658c9492bdbee7635283a6eef0ff6bf167da7cfc7"
+  },
+  {
+    "path": "src/screens/RegisterScreen.js",
+    "oldHash": "737c0f59ac0026f6f42f9d1c0f355af9b39aec37cf8646bbbb3a460b6a346d08",
+    "newHash": "14edd4d1a655faa4b8fa104b412f5aedc4cec4cf12bbe3b05b30466dc903de49"
+  }
+]

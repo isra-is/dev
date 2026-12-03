@@ -1,0 +1,17 @@
+{
+    "BlockchainScreenCreated":  true,
+    "ProtectedBlockchainApiConnected":  true,
+    "ConnectionStatusVisible":  true,
+    "MerkleProofVisible":  true,
+    "OnChainVerificationConnected":  true,
+    "SafeAnchorConfirmation":  true,
+    "AuditorReadOnly":  true,
+    "BallotPrivacyExplained":  true,
+    "NavigationUpdated":  true,
+    "DashboardConnected":  true,
+    "AuditWorkspaceUpdated":  true,
+    "FrontendExportPassed":  true,
+    "ExistingBackendUnchanged":  true,
+    "ExistingVotingDataUnchanged":  true,
+    "ExistingBlockchainAnchorUnchanged":  true
+}

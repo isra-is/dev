@@ -1,0 +1,21 @@
+SecureVote simple voter help package verification — 2026-10-11
+
+PASS: 19 component/policy tests; 0 failures (see test-results.txt).
+PASS: Updated JS parsed and relative imports resolved against a known source fixture.
+PASS: Test-adapter bundle built for the voter UI. Camera, speech and backend are stubbed.
+PASS: Manifest hashes match all 23 delivered app files.
+PASS: Known source fixture satisfies all 12 prerequisite guards.
+PASS: Python model of installer preflight accepts known and already-installed versions.
+PASS: Preflight model refuses corrupt payload, unknown App.js and changed face policy.
+PASS: Backup/restore data model reproduces prior file contents/absence.
+PASS: No security controller, admin screen, backend or contract is in the payload.
+PASS: Seven illustrated MP4 clips decode as H.264, 440x620, eight seconds each.
+PASS: ZIP CRC, contents, source hashes, README and developer test files checked.
+
+LIMITATIONS
+The PowerShell installer and rollback were not executed on Windows. Preflight/restore
+checks above are a Python model, not a claim of Windows execution. Browser preview
+was unavailable. No live phone, actual screen-reader, speech pronunciation, camera
+or real-voting end-to-end test was possible. Clips are sample illustrations, not
+recordings of the application. Device-language voices and word boundary availability
+vary. Translation and usability need review by speakers/users of each language.

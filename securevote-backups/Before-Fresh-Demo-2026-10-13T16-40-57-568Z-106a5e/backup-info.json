@@ -1,0 +1,13 @@
+{
+  "createdAt": "2026-10-13T16:40:57.594Z",
+  "backend": "C:\\dev\\backend",
+  "originalMfaKeyPath": "C:\\Users\\israz\\AppData\\Local\\SecureVote\\Security\\admin-mfa.key",
+  "originalDeploymentPath": "C:\\dev\\securevote-blockchain\\deployments\\localhost.json",
+  "counts": {
+    "administrators": 1,
+    "voters": 3,
+    "elections": 2,
+    "ballots": 2
+  },
+  "blockchainStateIncluded": false
+}

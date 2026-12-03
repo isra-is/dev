@@ -1,0 +1,38 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ ring counts accepted checks; movement completion alone is not identity success (107.612239ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ server mismatch has retry, no Continue or fallback approval (63.860718ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ truthy nonboolean server result cannot approve a face (51.52818ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ two faces during a pending match discard late success and reset progress (42.725416ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ cancelled enrollment does not apply late server enrollment response (62.952463ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ backgrounding revokes a displayed match (48.546347ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ frozen video and ended camera require a new attempt (43.458567ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ dark capture gets specific guidance and cannot advance calibration (61.931355ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ camera permission denial offers retry without a start action (43.894414ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ navigation away stops the camera and invalidates the attempt (54.740588ms)
+✔ all seven languages provide complete face actions, recovery and directions (0.467725ms)
+✔ light measurement handles dark, overexposed, normal and missing pixels (0.109052ms)
+✔ attempt generation cannot reuse approvals across interruptions (0.072007ms)
+✔ word highlight uses actual offsets, rejects stale timing and supports Unicode (0.654993ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ rendered UI has one instruction, real progress and working listen/stop/help controls (9.174725ms)
+✔ unchanged backend rejects unrelated and mixed synthetic face descriptors (2.083726ms)
+✔ unchanged matching threshold rejects synthetic score below 0.72 (1.009411ms)
+✔ first enrollment retains explicit consent and then runs the post-login comparison (32.429506ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1068.86872

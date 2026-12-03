@@ -1,0 +1,11 @@
+﻿{
+    "voters":  2,
+    "voter_verifications":  2,
+    "elections":  1,
+    "candidates":  3,
+    "voter_election_participation":  2,
+    "ballots":  2,
+    "admin_audit_log":  null,
+    "admin_audit_logs":  null,
+    "blockchain_ballot_anchors":  1
+}

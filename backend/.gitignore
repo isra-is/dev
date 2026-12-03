@@ -1,0 +1,13 @@
+.env
+node_modules/
+*.db
+*.db-*
+npm-debug.log*
+
+# SecureVote local/generated backend files
+.venv/
+*.bak
+server-before-*
+voting.before-*
+coverage/
+*.log

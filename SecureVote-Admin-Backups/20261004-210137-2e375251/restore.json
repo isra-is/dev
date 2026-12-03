@@ -1,0 +1,32 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "backend/admin_routes.js",
+        "new":  "8e6eb0085f16759be6a00a46efd9929aa70ce6e01359b1fd132227c43288df37"
+    },
+    {
+        "existed":  false,
+        "path":  "backend/admin_security_service.js",
+        "new":  "3a35334169d4586603362216ece3ad0ce8fa41ee0e5ccbd5d3e48b86cc71853c"
+    },
+    {
+        "existed":  false,
+        "path":  "backend/admin_security_setup.js",
+        "new":  "4f0fe4776d862da67464dc093cab1fbaf2c7bfa7ae756a3d6c46d969fce3ad71"
+    },
+    {
+        "existed":  true,
+        "path":  "backend/auth.js",
+        "new":  "02e8105a2702ca16b41526528fbbb0b0be5fb1df2dc36c971af081be8120dfca"
+    },
+    {
+        "existed":  true,
+        "path":  "voting-app/src/screens/AdminDashboardScreen.js",
+        "new":  "f685f872e840a256a0d0ce417fe218c0ae5c03961dce7b4a2b7ce639c37556de"
+    },
+    {
+        "existed":  true,
+        "path":  "voting-app/src/screens/AdminLoginScreen.js",
+        "new":  "1249d9f63b86dcd578ed2a8ac9bc1f1a7ee79a66377e39a5ab1ddd100f7667e1"
+    }
+]

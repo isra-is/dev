@@ -1,0 +1,11 @@
+{
+    "BlockchainProjectCreated":  true,
+    "Hardhat3Installed":  true,
+    "SmartContractCompiled":  true,
+    "ContractTestsPassed":  true,
+    "BallotPrivacyPreserved":  true,
+    "AuthorityOnlyAnchoring":  true,
+    "DuplicateRootProtection":  true,
+    "ExistingBackendUnchanged":  true,
+    "ExistingFrontendUnchanged":  true
+}

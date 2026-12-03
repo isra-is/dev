@@ -1,0 +1,42 @@
+{
+  "passed": 26,
+  "checks": [
+    "Server starts with additive migration",
+    "Admin password and authenticator login succeeds for both roles",
+    "Anonymous users, voters and auditors cannot create elections",
+    "Creating an election requires a state",
+    "Legacy election blocked until state is explicitly configured and then locked",
+    "Activation requires profiles for all candidates",
+    "Profile writes require election administrator role",
+    "Client cannot self-assign a reviewed status",
+    "SVG and non-photo data rejected",
+    "Demo data cannot be marked as factual reviewed claims",
+    "Declared profile review requires evidence references",
+    "Stale review revision is rejected",
+    "Editing a reviewed profile clears review and blocks activation",
+    "Rejected declared profile blocks activation",
+    "Two saved demo profiles allow activation",
+    "Profile editing and review are locked after activation",
+    "Voter receives saved profile/photo but not private reviewer note",
+    "Wrong state and wrong constituency rejected at list, candidate, authorization and vote layers",
+    "Case and outer whitespace do not prevent a valid match",
+    "Registry change after permission issuance is rechecked at vote submission",
+    "Suspended registry cannot view candidates or obtain permission",
+    "Two simultaneous vote submissions accept exactly one ballot",
+    "Legacy state setup checks existing participants and preserves ballots",
+    "Ballot hash chain remains valid",
+    "Profile changes, reviews and legacy state configuration are audited",
+    "Admin logout revokes the session"
+  ],
+  "runtime": {
+    "node": "v24.19.0",
+    "sqlite": "12.11.1",
+    "zod": "4.4.3"
+  },
+  "limitations": [
+    "Synthetic accounts only; original voter database was excluded from upload.",
+    "Synthetic face-enrollment fixtures and direct service-issued vote authorization; camera/liveness not exercised.",
+    "No running blockchain node in this test; local ballot hash-chain only.",
+    "Windows installer, full Expo build, physical phone and screen-reader interactions require local verification."
+  ]
+}

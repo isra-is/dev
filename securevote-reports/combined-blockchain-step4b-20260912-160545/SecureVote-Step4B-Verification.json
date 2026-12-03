@@ -1,0 +1,18 @@
+{
+    "checked_at":  "2026-09-12T10:35:53.7297528Z",
+    "step":  "4B",
+    "combined_verification_endpoint":  true,
+    "ballot_hash_chain_required":  true,
+    "participation_and_ballot_counts_required":  true,
+    "exact_merkle_root_and_count_receipt_required":  true,
+    "blockchain_root_required":  true,
+    "stable_snapshot_required":  true,
+    "misleading_history_label_corrected":  true,
+    "live_database_opened_by_installer":  false,
+    "live_database_wal_changed":  false,
+    "blockchain_transactions_submitted":  0,
+    "backend_source_sha256":  "974f4a8ea13dba8d04ca4dfab2d2f9a435b8032e6365fc768324358f930e3d15",
+    "frontend_source_sha256":  "df1b7bd5d6f8aebe219a8c747a0e2b13e8cabe245701d50c4acb18ac3b36d876",
+    "backup":  "C:\\dev\\securevote-backups\\combined-blockchain-step4b-20260912-160545",
+    "web_export":  "C:\\dev\\securevote-reports\\combined-blockchain-step4b-20260912-160545\\web-export"
+}

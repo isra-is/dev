@@ -1,0 +1,19 @@
+﻿{
+    "completed_at":  "2026-09-09T10:09:31.7016173+05:30",
+    "screen_created":  true,
+    "protected_admin_token_used":  true,
+    "list_and_search_connected":  true,
+    "status_filters":  [
+                           "ALL",
+                           "ELIGIBLE",
+                           "SUSPENDED",
+                           "REVOKED"
+                       ],
+    "add_form_connected":  true,
+    "voter_id_format":  "9AA99AA999",
+    "duplicate_errors_displayed":  true,
+    "backend_database_blockchain_changed":  false,
+    "backup_root":  "C:\\dev\\securevote-backups\\admin-eligible-ui-step3d2-20260909-100922",
+    "report_root":  "C:\\dev\\securevote-reports\\admin-eligible-ui-step3d2-20260909-100922",
+    "web_export":  "C:\\dev\\securevote-reports\\admin-eligible-ui-step3d2-20260909-100922\\web-export"
+}

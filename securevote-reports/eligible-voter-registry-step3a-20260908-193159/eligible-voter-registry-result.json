@@ -1,0 +1,19 @@
+﻿{
+    "completed_at":  "2026-09-08T19:31:59.7300869+05:30",
+    "eligible_voter_table_created":  true,
+    "eligible_voter_rows":  0,
+    "existing_voters_unchanged":  true,
+    "ballots_unchanged":  true,
+    "face_enrollments_unchanged":  true,
+    "blockchain_anchors_unchanged":  true,
+    "audit_entries_unchanged":  true,
+    "duplicate_voter_id_blocked":  true,
+    "invalid_status_blocked":  true,
+    "ballot_chain_valid":  true,
+    "ballots_checked":  2,
+    "foreign_key_errors":  0,
+    "sqlite_quick_check":  "ok",
+    "registration_enforcement_enabled":  false,
+    "backup_root":  "C:\\dev\\securevote-backups\\eligible-voter-registry-step3a-20260908-193159",
+    "report_root":  "C:\\dev\\securevote-reports\\eligible-voter-registry-step3a-20260908-193159"
+}

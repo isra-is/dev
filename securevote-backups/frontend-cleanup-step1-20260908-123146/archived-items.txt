@@ -1,0 +1,6 @@
+﻿.venv
+candidate-feature-backup-20260830-225338
+SecureVote-Admin-Frontend-Step1.ps1
+step3b1_patch.js
+public\face-embedding-test.html
+src\theme.js

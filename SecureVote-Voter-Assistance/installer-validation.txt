@@ -1,0 +1,2 @@
+Voter assistance files parse successfully and their local imports are present.
+Payload checksums and local-import validation passed. Simulated preflight accepts reviewed base, accepts installed files, and rejects unknown local changes. PowerShell was not executed.

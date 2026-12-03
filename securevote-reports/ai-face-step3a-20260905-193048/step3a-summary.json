@@ -1,0 +1,18 @@
+﻿{
+    "FaceSchemaCreated":  true,
+    "EncryptionKeyConfigured":  true,
+    "AES256GcmEncryptionCreated":  true,
+    "VerifiedVotersOnly":  true,
+    "ProtectedVoterApiConnected":  true,
+    "RawImagesStored":  false,
+    "OneTimeEnrollmentEnforced":  true,
+    "IsolatedTestsPassed":  true,
+    "ExistingVotersPreserved":  true,
+    "ExistingVotingDataPreserved":  true,
+    "ExistingBlockchainDataPreserved":  true,
+    "ExistingFrontendUnchanged":  true,
+    "RealFaceEnrolledDuringInstall":  false,
+    "CameraOrLivenessEnabled":  false,
+    "BackupPath":  "C:\\dev\\securevote-backups\\ai-face-step3a-20260905-193048",
+    "ReportPath":  "C:\\dev\\securevote-reports\\ai-face-step3a-20260905-193048"
+}

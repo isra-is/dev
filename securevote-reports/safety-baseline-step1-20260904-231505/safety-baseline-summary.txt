@@ -1,0 +1,61 @@
+﻿SecureVote - Roadmap Step 1: Safety Baseline
+Generated: 2026-09-04T23:15:06.4314658+05:30
+Baseline passed: True
+Required checks: 25/25
+Pending roadmap items: 1
+
+[PASS] [REQUIRED] Database - SQLite database integrity
+  SQLite integrity_check result: True.
+[PASS] [REQUIRED] Database - Foreign-key integrity
+  No foreign-key violations: True.
+[PASS] [REQUIRED] Voting - One person, one vote database constraint
+  Participation uses a composite primary key for voter and election.
+[PASS] [REQUIRED] Privacy - Anonymous ballot schema
+  The ballots table does not contain a voter_id column.
+[PASS] [REQUIRED] Integrity - Ballot hash chain
+  Ballots checked: 2; total ballots: 2.
+[PASS] [REQUIRED] Audit - Administrator audit hash chain
+  Audit entries checked: 22.
+[PASS] [REQUIRED] Audit - Append-only audit triggers
+  Both update-prevention and delete-prevention triggers exist.
+[PASS] [REQUIRED] Eligibility - Voter verification coverage
+  Missing verification records: 0.
+[PASS] [REQUIRED] Authentication - Password hashes stored instead of plaintext
+  Invalid voter hashes: 0; invalid administrator hashes: 0.
+[PASS] [REQUIRED] Authentication - OTP digests have the expected length
+  Invalid OTP digest records: 0.
+[PASS] [REQUIRED] Voting - Participation and anonymous ballot counts match
+  Elections checked: 1.
+[PASS] [REQUIRED] Backend - Security middleware configured
+  Helmet, rate limiting, JSON size limit, and technology-header removal were inspected.
+[PASS] [REQUIRED] Authorization - Administrator role checks configured
+  Administrator authentication and role middleware are present.
+[PASS] [REQUIRED] Eligibility - Voting route checks verified status
+  The voter election/voting flow checks the verification record.
+[PASS] [REQUIRED] Session - Access tokens have an expiry
+  The authentication module contains token-expiry configuration.
+[PASS] [REQUIRED] Database - SQLite safety pragmas configured
+  Foreign keys, WAL mode, and busy timeout are configured.
+[PASS] [REQUIRED] Secrets - Sensitive backend files are ignored
+  .gitignore should exclude .env, database files, and node_modules.
+[PASS] [REQUIRED] Secrets - Configured signing secrets are at least 32 bytes
+  Secret variables checked without displaying values: 3.
+[PASS] [REQUIRED] OTP - Development OTP cannot run in production
+  The backend refuses console OTP delivery when NODE_ENV is production.
+[NEEDS ATTENTION] [INFORMATION] Roadmap - Real OTP delivery configured
+  Current delivery mode: console. Real delivery belongs to Roadmap Step 2.
+[PASS] [REQUIRED] Session - Frontend uses one administrator token key
+  adminToken references: 9; obsolete adminAccessToken references: 0.
+[PASS] [REQUIRED] Runtime - Backend health endpoint is reachable
+  GET /api/health returned HTTP 200.
+[PASS] [REQUIRED] Runtime - Security headers are returned
+  Checked technology disclosure, MIME sniffing, content security, and referrer headers.
+[PASS] [REQUIRED] Runtime - CORS allows the app and blocks an untrusted origin
+  Local Expo web origin was allowed; an untrusted example origin received no allow-origin header.
+[PASS] [REQUIRED] Authorization - Protected endpoints reject missing tokens
+  Protected endpoints tested: 8.
+[PASS] [REQUIRED] Results - Active-election results remain locked
+  Active election result request returned HTTP 403.
+
+Important: console OTP is development-only. Real SMS/email OTP is Roadmap Step 2.
+No voter, ballot, election, source file, or audit row was changed by this inspection.

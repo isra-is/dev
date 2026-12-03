@@ -1,0 +1,21 @@
+{
+    "checked_at":  "2026-09-12T11:18:19.9733526Z",
+    "step":  "5A",
+    "voting_time_face_verification_required":  true,
+    "liveness_required_before_face_comparison":  true,
+    "permission_lifetime_seconds":  120,
+    "permission_one_time":  true,
+    "permission_voter_bound":  true,
+    "permission_election_bound":  true,
+    "permission_digest_only_at_rest":  true,
+    "permission_consumed_atomically_with_vote":  true,
+    "direct_vote_without_permission_blocked":  true,
+    "active_registry_status_rechecked":  true,
+    "candidate_choice_sent_to_face_endpoint":  false,
+    "raw_camera_photograph_uploaded":  false,
+    "live_database_opened_by_installer":  false,
+    "blockchain_transactions_submitted":  0,
+    "first_backend_restart_creates_empty_authorization_table":  true,
+    "backup":  "C:\\dev\\securevote-backups\\voting-face-authorization-step5a-20260912-164811",
+    "web_export":  "C:\\dev\\securevote-reports\\voting-face-authorization-step5a-20260912-164811\\web-export"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "sqliteQuickCheck":  "ok",
+    "foreignKeyErrors":  0,
+    "ballotChainValid":  true,
+    "ballotsChecked":  2,
+    "totalBallots":  2
+}

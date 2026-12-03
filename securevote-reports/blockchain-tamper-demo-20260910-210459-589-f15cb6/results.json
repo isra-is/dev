@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-09-10T15:35:00.468Z",
+  "electionId": 1,
+  "connection": {
+    "connected": true,
+    "network": "localhost",
+    "chainId": 31337,
+    "latestBlock": 2,
+    "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "authority": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "deploymentId": "b3098d2adad3a5a53ed1e3ca971778501fe772a4c2d99884b2f36405a5f3178d",
+    "deploymentTransactionVerified": true
+  },
+  "baseline": {
+    "algorithm": "SECUREVOTE_MERKLE_V1",
+    "electionId": 1,
+    "ballotCount": 2,
+    "merkleRoot": "0xd19ff8202a7b2777227d20c2bc0e4e25f739b40cd9752758086f586b345c9cfa"
+  },
+  "results": [
+    {
+      "scenario": "Original snapshot",
+      "ballotCount": 2,
+      "chainValid": true,
+      "chainFailure": null,
+      "merkleRoot": "0xd19ff8202a7b2777227d20c2bc0e4e25f739b40cd9752758086f586b345c9cfa",
+      "rootExistsOnChain": true,
+      "matchesFixedBaseline": true,
+      "accepted": true,
+      "expectedOutcomeConfirmed": true
+    },
+    {
+      "scenario": "Edit ballot data; retain stored hashes",
+      "ballotCount": 2,
+      "chainValid": false,
+      "chainFailure": "BALLOT_HASH_MISMATCH",
+      "merkleRoot": "0xd19ff8202a7b2777227d20c2bc0e4e25f739b40cd9752758086f586b345c9cfa",
+      "rootExistsOnChain": true,
+      "matchesFixedBaseline": true,
+      "accepted": false,
+      "expectedOutcomeConfirmed": true
+    },
+    {
+      "scenario": "Edit ballot data and rebuild the hash chain",
+      "ballotCount": 2,
+      "chainValid": true,
+      "chainFailure": null,
+      "merkleRoot": "0x90b582bcdace55e0ee526429a2cc988a91df909678e2ce53b5ecb185c2819812",
+      "rootExistsOnChain": false,
+      "matchesFixedBaseline": false,
+      "accepted": false,
+      "expectedOutcomeConfirmed": true
+    },
+    {
+      "scenario": "Delete a ballot and rebuild the remaining chain",
+      "ballotCount": 1,
+      "chainValid": true,
+      "chainFailure": null,
+      "merkleRoot": "0xccfa84851c4f254fbb00cb8b65e1a48b1e7904922af14ad132ae96b0c63091da",
+      "rootExistsOnChain": false,
+      "matchesFixedBaseline": false,
+      "accepted": false,
+      "expectedOutcomeConfirmed": true
+    }
+  ],
+  "liveOpenedReadOnly": true,
+  "liveContentUnchanged": true,
+  "testDatabases": "ballot-only SQLite databases in memory",
+  "blockchainTransactionsSubmitted": 0,
+  "scope": "Demonstration only; application verification endpoint unchanged"
+}

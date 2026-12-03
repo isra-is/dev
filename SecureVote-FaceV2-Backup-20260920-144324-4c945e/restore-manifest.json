@@ -1,0 +1,72 @@
+﻿[
+    {
+        "path":  "backend/admin_routes.js",
+        "oldHash":  "06f32cd593d470824d874e0a5b53f0ad7dd2cdcb7e5b9998981f191a460069a3",
+        "newHash":  "35b90b67e9cdf629e4daac82b69a1c5b3708e0ef0268194163a4b0de5c8bcabf",
+        "target":  "C:\\dev\\backend\\admin_routes.js",
+        "existed":  true
+    },
+    {
+        "path":  "backend/face_enrollment_routes.js",
+        "oldHash":  "c99fda1680d2c2d161b6246df2ddb0dc81b1d0788a70c0625c8f599970e98144",
+        "newHash":  "452f8866d3b610e2e6f817f297fed50ac24fd9af47b8cc2b0ce10987aaf3c65e",
+        "target":  "C:\\dev\\backend\\face_enrollment_routes.js",
+        "existed":  true
+    },
+    {
+        "path":  "backend/face_enrollment_service.js",
+        "oldHash":  "a3841f204c8377d1434580d072066c804d34c05af72b4ee7775d823d44b5500a",
+        "newHash":  "29bb142fe912b2adc8f9e7ba1b2bc6c6fdbb166f1a8976c32fcf35ee9a87f613",
+        "target":  "C:\\dev\\backend\\face_enrollment_service.js",
+        "existed":  true
+    },
+    {
+        "path":  "backend/face_sample_policy.js",
+        "oldHash":  null,
+        "newHash":  "2868502bb84303059d021e92b4874bca30630c8b5f14e219db32cf3ca8375e11",
+        "target":  "C:\\dev\\backend\\face_sample_policy.js",
+        "existed":  false
+    },
+    {
+        "path":  "backend/identity_reference_match_service.js",
+        "oldHash":  "65880e934599ef969566244da049c0964cf2428ce8570850aa2862445e7c2509",
+        "newHash":  "8b259736e98ba836356bb797a7bd5e1a8680fe78f053e99868394eda9971bd7d",
+        "target":  "C:\\dev\\backend\\identity_reference_match_service.js",
+        "existed":  true
+    },
+    {
+        "path":  "backend/identity_reference_service.js",
+        "oldHash":  "f83bc4e9abf08d2c43f774fa263078e8c1c0324086baf5fcb783bf9f469acc43",
+        "newHash":  "debe5e4ff6cc083f7bf1ac00eb83eaba78b8a5094202e63f6ab161447436c3c8",
+        "target":  "C:\\dev\\backend\\identity_reference_service.js",
+        "existed":  true
+    },
+    {
+        "path":  "frontend/src/screens/AdminEligibleVotersScreen.js",
+        "oldHash":  "8f44cc1a4258e0d2cba839b4e24d3f88522314faf8adfd2aff8719e7ff30202e",
+        "newHash":  "51074fc3163518332c1f41bc5018d01bfc4ee9ab5e84a0a0b7ac13a6e9c0d6f0",
+        "target":  "C:\\dev\\voting-app\\src\\screens\\AdminEligibleVotersScreen.js",
+        "existed":  true
+    },
+    {
+        "path":  "frontend/src/screens/FaceEnrollmentScreen.js",
+        "oldHash":  "fe24043614ba5f22b03a6031356f0ca4ec9882d45ff2e63ff962afc227bce9ec",
+        "newHash":  "2021b15f3899a8b063f58f1c490cdbf6c311d53a38f50c2d65dd70ae2ef70b68",
+        "target":  "C:\\dev\\voting-app\\src\\screens\\FaceEnrollmentScreen.js",
+        "existed":  true
+    },
+    {
+        "path":  "frontend/src/security/FaceCaptureV2.js",
+        "oldHash":  null,
+        "newHash":  "cb8948c6894da290c975d8408165972ec75725bff1c14724072a21ed7ea50011",
+        "target":  "C:\\dev\\voting-app\\src\\security\\FaceCaptureV2.js",
+        "existed":  false
+    },
+    {
+        "path":  "frontend/src/security/SecureVotingSession.js",
+        "oldHash":  "1cb944bb89ff47b6bdcdd4879c67bea5cfcb18c9c5b33ad8190ba631f4cf508a",
+        "newHash":  "49858cacd425a338b495b0ebf1c648eab77988cbd56e4ad4f84808a709c2e681",
+        "target":  "C:\\dev\\voting-app\\src\\security\\SecureVotingSession.js",
+        "existed":  true
+    }
+]

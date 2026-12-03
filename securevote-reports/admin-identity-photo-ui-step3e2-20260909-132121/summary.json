@@ -1,0 +1,19 @@
+{
+    "step":  "3E2",
+    "passed":  true,
+    "installed_at":  "2026-09-09T13:21:35.6097655+05:30",
+    "protected_admin_screen":  true,
+    "local_photo_processing":  true,
+    "raw_photo_uploaded":  false,
+    "raw_photo_stored":  false,
+    "one_face_required":  true,
+    "encrypted_template_endpoint_connected":  true,
+    "duplicate_face_response_supported":  true,
+    "replacement_confirmation":  true,
+    "photo_size_limit_mb":  8,
+    "face_model":  "SECUREVOTE_HUMAN_FACERES_V1",
+    "embedding_dimensions":  1024,
+    "backend_changed":  false,
+    "database_changed":  false,
+    "blockchain_changed":  false
+}

@@ -1,0 +1,85 @@
+{
+  "based_on": "SecureVote-Source-20261012-234215-bf3468.zip",
+  "files": [
+    {
+      "path": "backend/election_readiness.js",
+      "before": null,
+      "after": "6fd6013c21a5c2a6d0555f591064a53c42911842772b65219ea496c1a8d3014d"
+    },
+    {
+      "path": "backend/db.js",
+      "before": "8ff35b8b0defacc95a79c3cc885b22c75b9843a145138c0159f076c4491ecfa7",
+      "after": "55055678f23032d6dac264fad493359b2e678b634a6a16f2cd9813b651f7f638"
+    },
+    {
+      "path": "backend/admin_routes.js",
+      "before": "8e6eb0085f16759be6a00a46efd9929aa70ce6e01359b1fd132227c43288df37",
+      "after": "cb153fdfe9be481bc50fb3fe81380f1dae8003cc23b6bb5e3bfcb53cd201f1e0"
+    },
+    {
+      "path": "backend/server.js",
+      "before": "61c904bd08cbc211c9d287bc338632ead302d3f75b05a95ea584f04e02a3c2b4",
+      "after": "ab116466d83ded29c8d6a5c812682f3cfac338b307e3a6edd3a615332e3bde10"
+    },
+    {
+      "path": "backend/vote_authorization_service.js",
+      "before": "5d3f118fb06e539fde971ef0a5ab44e97f4bb201ef6ba363f658c6b9ced159e6",
+      "after": "5db5ce4eabddabc56df4c604e819da18fb846c20dff28ac4d03c4a8bd7cbd3ca"
+    },
+    {
+      "path": "voting-app/src/screens/CandidateProfileEditor.js",
+      "before": null,
+      "after": "92f97bd52a27a1d0f9405b394038b64509209f6a38113059e1448bf02eb492c6"
+    },
+    {
+      "path": "voting-app/src/screens/AdminElectionManagementScreen.js",
+      "before": "4e9cddb63775cf11ee1b8a7a0e88b5f22c8f1e63c4c26881fefa89b9d8485104",
+      "after": "ec777609a9aa5dc71596a6d19e4486252bb123fdd676bae26947c6abf9c4d4a2"
+    },
+    {
+      "path": "voting-app/src/screens/ElectionStateSetup.js",
+      "before": null,
+      "after": "c2e3293975ef0d42fee65844abb49fdb5d659de816448a253d4983e5cf7a01c7"
+    },
+    {
+      "path": "voting-app/src/screens/DashboardScreen.js",
+      "before": "f9c1f03d0182d44c0bf66d283b39fde5f4799f30f687ee7f3ddce6c58a01b1fd",
+      "after": "f8e365764045e7410b0f1403117568aba48a13400e70ccef37f1515cb18db2bf"
+    },
+    {
+      "path": "voting-app/src/data/candidateProfiles.js",
+      "before": "6e1379fd1c480e34994fb9659b96949b30fd8d0609eebd35e26593669194fbca",
+      "after": "041cb0be15459511f707fc259a3332beffa3169e7212776281b5a19e6cf26455"
+    }
+  ],
+  "guards": [
+    {
+      "path": "backend/auth.js",
+      "hash": "02e8105a2702ca16b41526528fbbb0b0be5fb1df2dc36c971af081be8120dfca"
+    },
+    {
+      "path": "backend/admin_security_service.js",
+      "hash": "3a35334169d4586603362216ece3ad0ce8fa41ee0e5ccbd5d3e48b86cc71853c"
+    },
+    {
+      "path": "backend/eligible_voter_registry.js",
+      "hash": "4f9f2ff131c3eb54f72caac83b59066e11c816ebd321bd480e61762814295e6f"
+    },
+    {
+      "path": "backend/ballot_integrity.js",
+      "hash": "d9f30afb07bff38888a872752490bc7014cd04d4042457457052518038e5b842"
+    },
+    {
+      "path": "backend/package.json",
+      "hash": "57b9750bf1ae8098049b829771b9b416f3a8932639713b0d6bf4e758fd0ff403"
+    },
+    {
+      "path": "voting-app/package.json",
+      "hash": "ae8761706c7783b6d40375d21d02f67adba2e7d8544c16f1dc2330fb203f0bae"
+    },
+    {
+      "path": "voting-app/src/screens/CandidatesScreen.js",
+      "hash": "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6"
+    }
+  ]
+}

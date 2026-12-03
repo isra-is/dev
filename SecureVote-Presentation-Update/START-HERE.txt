@@ -1,0 +1,137 @@
+SECUREVOTE - PRESENTATION UPDATE, 13 OCTOBER 2026
+Based on your uploaded source: SecureVote-Source-20261012-234215-bf3468.zip
+
+WHAT THIS UPDATE DOES
+1. Stores an explicit state for each election.
+2. Enforces approved registry + state + constituency at candidate access,
+   voting permission issuance, and final vote submission.
+3. Adds candidate photos and profiles in Admin > Election Management.
+4. Separates Fictional demo profiles from Declared information.
+5. Records a manual evidence review and clears it whenever a profile is edited.
+6. Locks profiles at election activation. Declared profiles must be reviewed;
+   every candidate must have a saved profile before a NEW election is activated.
+7. Removes the old name-matched, hardcoded candidate biographies. The voter page
+   now reads the profile saved for that candidate ID.
+
+INSTALL - DO THIS FIRST
+1. Extract this ZIP into C:\dev\SecureVote-Presentation-Update
+   Install.ps1 must be directly inside that folder.
+2. Press Ctrl+C in the backend terminal and the Expo frontend terminal.
+   You can leave the blockchain terminal running.
+3. Open PowerShell and run:
+
+   powershell -NoProfile -ExecutionPolicy Bypass -File "C:\dev\SecureVote-Presentation-Update\Install.ps1"
+
+4. Wait for UPDATE INSTALLED AND FILE HASHES VERIFIED.
+   If you see STOP or a red error, stop and send the complete message.
+   Do not overwrite the source manually or edit the manifest to bypass a check.
+5. Start the backend in one terminal:
+
+   cd C:\dev\backend
+   npm start
+
+6. Start the frontend in a second terminal:
+
+   cd C:\dev\voting-app
+   npx expo start --web --clear
+
+7. Refresh the browser and sign in as administrator with your existing password
+   and authenticator. Open Election Management.
+
+IMPORTANT FIRST ADMIN ACTION
+Existing elections have no state in the uploaded schema. This update does NOT
+infer a state. These elections will not accept votes until you set their state.
+Select your existing election, find Set this election's state, enter the exact
+approved state name from your eligible-voter register, select Review state, then
+Confirm and lock state. The state cannot be changed through this console later.
+If existing participants conflict with that state/constituency, the backend
+refuses the update. Preserve that election and create a separate class demo.
+Historical ballots are preserved. Closing an existing election still works.
+
+FOR YOUR CLASS DEMO
+Use a new Upcoming election so you can add candidate details before voting.
+Do not close or recreate an existing election just to add profiles to it.
+
+1. Create election, for example:
+   Title: SecureVote Class Demonstration
+   State: Karnataka
+   Constituency: Demo Central
+   Use these names in the eligible-voter register too. They are demonstration
+   jurisdictions, not a claim about anyone's real voter registration.
+2. Add two or more candidates using their names and demo party/group names.
+3. Select Edit profile beside each candidate.
+4. Select Fictional demo profile if the background/qualifications are invented.
+5. Choose candidate photo (JPEG or PNG, less than 5 MB). Use a consented photo.
+   Photos are resized to a small JPEG by the browser; there is no new dependency.
+6. Enter introduction, education, occupation, previous roles, previous party
+   affiliations, community work, priorities and evidence references as relevant.
+7. Select Save profile. Complete all candidates before activation.
+8. Activate the election only after checking the candidate list and profiles.
+   Profile changes are locked afterwards, including photos and review decisions.
+9. Use the existing Eligible Voters screen for consenting classmates. The source
+   export contains no roster. This update does not invent/import real classmates,
+   generate accounts, change face verification, or bypass identity checks.
+10. Assign one test participant Karnataka / Demo Central, another Kerala /
+    Demo Central, and another Karnataka / Demo North. Keep their account and
+    approved registry jurisdiction consistent. These should be distinct test
+    participants; do not try to register the same face as several people.
+11. Use the existing identity-reference, registration, approval and face-enrolment
+    flow. Eligible registry entries are not automatically registered accounts.
+
+CANDIDATE INFORMATION REVIEW
+- Fictional demo profile: always labelled fictional. It cannot be marked as
+  factual, evidence-reviewed information.
+- Declared information: initially unreviewed. Add public references, independently
+  inspect the claims, and write a private review note. Select Mark evidence
+  reviewed or Reject information, then Confirm review decision.
+- An administrator can do this review. A separate second reviewer is not enforced.
+- Evidence references are visible to voters. Do not paste private identity papers,
+  credentials, private document links or personal contact information.
+- Review notes and reviewer IDs are not included in the voter profile response.
+- Editing any profile field clears the review. A stale review revision is rejected.
+- A stored hash identifies the content revision in the local admin audit record.
+  These candidate profile hashes are NOT anchored by this update's blockchain
+  code. Existing ballot anchoring remains separate.
+- Manual review does not prove a degree, achievement or photograph is genuine.
+  No automatic fake-information detector is included.
+
+CHECK ON YOUR LAPTOP AFTER INSTALLATION
+[ ] Admin password + authenticator login works.
+[ ] Election state is visible and saved correctly.
+[ ] Create a new Upcoming election with the intended state and constituency.
+[ ] Add a profile and photo; refresh and confirm both persist.
+[ ] All candidate details and the demo/review status appear on the voter page.
+[ ] Activation is blocked if a candidate profile is missing or a declared profile
+    has not been reviewed.
+[ ] Profile editing is rejected after activation.
+[ ] Correct-state/constituency voter can continue through the real face check.
+[ ] Wrong-state voter cannot obtain permission or cast a vote.
+[ ] Wrong-constituency voter cannot obtain permission or cast a vote.
+[ ] Valid vote produces a receipt; repeat attempt is rejected.
+[ ] Anchor and verify the ballot proof using your existing blockchain screen.
+[ ] Existing voice guidance and TalkBack still work on the actual phone.
+
+Photo upload is designed for the admin page in a web browser (laptop or phone).
+Native Expo photo picking has not been added; native users see a browser hint.
+New profile field headings/review labels are in English. The existing language
+and voice features are retained; this update does not translate admin-entered
+candidate text or claim seven-language verification.
+
+BACKUPS AND RECOVERY
+The installer checks every file it replaces against the exact uploaded version.
+It backs up the affected source plus a consistent SQLite snapshot, including
+committed WAL data, under:
+C:\dev\SecureVote-Backups\Presentation-Update-<timestamp>-<suffix>
+The backup folder printed in PowerShell contains Restore.ps1.
+
+To restore the previous source, stop backend and Expo, then run that Restore.ps1
+using PowerShell -NoProfile -ExecutionPolicy Bypass -File "<full backup path>\Restore.ps1".
+The restore refuses to overwrite source edited after installation. It preserves
+the live database and votes; the additional column/profile table remain.
+It does NOT automatically restore the old database snapshot, because that could
+remove votes cast since the update. The old source also lacks the new state
+checks: report the issue before resuming the demo after a rollback.
+
+Keep database backups private. Do not upload them in another source review ZIP.
+No .env, passwords, face templates, real database, dependencies, old images or
+blockchain deployment files are distributed in this update.

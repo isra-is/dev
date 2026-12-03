@@ -1,0 +1,993 @@
+// admin_routes.js
+// Administrator authentication and protected election management.
+
+const express = require('express');
+const bcrypt = require('bcrypt');
+const { rateLimit } = require('express-rate-limit');
+const { z } = require('zod');
+
+const {
+  createAdminAccessToken,
+  authenticateAdministrator,
+} = require('./auth');
+
+const dummyPasswordHash =
+  '$2b$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy';
+
+const adminLoginSchema = z
+  .object({
+    email: z
+      .string()
+      .trim()
+      .email('Enter a valid email address.')
+      .max(254, 'Email address is too long.')
+      .transform((value) => value.toLowerCase()),
+
+    password: z
+      .string()
+      .min(1, 'Password is required.')
+      .max(128, 'Password is too long.'),
+  })
+  .strict();
+
+const createElectionSchema = z
+  .object({
+    title: z
+      .string()
+      .trim()
+      .min(3, 'Election title must contain at least 3 characters.')
+      .max(150, 'Election title is too long.'),
+
+    constituency: z
+      .string()
+      .trim()
+      .min(2, 'Constituency is required.')
+      .max(100, 'Constituency name is too long.'),
+  })
+  .strict();
+
+const createCandidateSchema = z
+  .object({
+    name: z
+      .string()
+      .trim()
+      .min(2, 'Candidate name must contain at least 2 characters.')
+      .max(100, 'Candidate name is too long.'),
+
+    party: z
+      .string()
+      .trim()
+      .min(2, 'Party name must contain at least 2 characters.')
+      .max(100, 'Party name is too long.'),
+  })
+  .strict();
+
+const electionStatusSchema = z
+  .object({
+    status: z.enum(['ACTIVE', 'CLOSED']),
+  })
+  .strict();
+
+const allowedStatusTransitions = {
+  UPCOMING: new Set(['ACTIVE']),
+  ACTIVE: new Set(['CLOSED']),
+  CLOSED: new Set(),
+};
+
+function parsePositiveId(value) {
+  if (
+    typeof value !== 'string' ||
+    !/^[1-9]\d*$/.test(value)
+  ) {
+    return null;
+  }
+
+  const parsedValue = Number(value);
+
+  return Number.isSafeInteger(parsedValue)
+    ? parsedValue
+    : null;
+}
+
+function sendValidationError(res, validationError) {
+  return res.status(400).json({
+    error: 'Invalid request data.',
+    details: validationError.issues.map((issue) => ({
+      field: issue.path.join('.') || 'request',
+      message: issue.message,
+    })),
+  });
+}
+
+function createAdminRouter({
+  db,
+  verifyBallotChain,
+}) {
+  const router = express.Router();
+
+  const adminLoginLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 5,
+    standardHeaders: true,
+    legacyHeaders: false,
+    skipSuccessfulRequests: true,
+    message: {
+      error:
+        'Too many unsuccessful administrator login attempts. Please try again later.',
+    },
+  });
+
+  function requireAdministratorRole(...allowedRoles) {
+    return (req, res, next) => {
+      try {
+        const administrator = db
+          .prepare(`
+            SELECT
+              id,
+              full_name,
+              email,
+              role,
+              is_active
+            FROM administrators
+            WHERE id = ?
+          `)
+          .get(req.adminId);
+
+        if (
+          !administrator ||
+          administrator.is_active !== 1 ||
+          administrator.role !== req.adminRole
+        ) {
+          return res.status(401).json({
+            error:
+              'Administrator account is unavailable.',
+          });
+        }
+
+        if (
+          !allowedRoles.includes(administrator.role)
+        ) {
+          return res.status(403).json({
+            error:
+              'You do not have permission to perform this administrator action.',
+          });
+        }
+
+        req.administrator = administrator;
+
+        return next();
+      } catch (err) {
+        console.error(
+          'administrator authorization error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    };
+  }
+
+  // POST /api/admin/login
+  router.post(
+    '/login',
+    adminLoginLimiter,
+    async (req, res) => {
+      try {
+        const validation =
+          adminLoginSchema.safeParse(req.body);
+
+        if (!validation.success) {
+          return sendValidationError(
+            res,
+            validation.error
+          );
+        }
+
+        const { email, password } = validation.data;
+
+        const administrator = db
+          .prepare(`
+            SELECT
+              id,
+              email,
+              password_hash,
+              role,
+              is_active
+            FROM administrators
+            WHERE email = ?
+          `)
+          .get(email);
+
+        const passwordCorrect =
+          await bcrypt.compare(
+            password,
+            administrator
+              ? administrator.password_hash
+              : dummyPasswordHash
+          );
+
+        if (
+          !administrator ||
+          administrator.is_active !== 1 ||
+          !passwordCorrect
+        ) {
+          return res.status(401).json({
+            error:
+              'Invalid administrator credentials.',
+          });
+        }
+
+        const token = createAdminAccessToken(
+          administrator.id,
+          administrator.role
+        );
+
+        return res.json({
+          token,
+          administrator: {
+            id: administrator.id,
+            email: administrator.email,
+            role: administrator.role,
+          },
+        });
+      } catch (err) {
+        console.error(
+          'administrator login error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  // GET /api/admin/me
+  router.get(
+    '/me',
+    authenticateAdministrator,
+    requireAdministratorRole(
+      'ELECTION_ADMIN',
+      'AUDITOR'
+    ),
+    (req, res) => {
+      return res.json({
+        id: req.administrator.id,
+        full_name:
+          req.administrator.full_name,
+        email: req.administrator.email,
+        role: req.administrator.role,
+      });
+    }
+  );
+
+  const adminIntegrityLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 10,
+    standardHeaders: true,
+    legacyHeaders: false,
+    message: {
+      error:
+        'Too many integrity checks. Please try again later.',
+    },
+  });
+
+  // GET /api/admin/security/overview
+  // Returns security aggregates only. It never exposes voter identities,
+  // ballot choices, authentication secrets or private keys.
+  router.get(
+    '/security/overview',
+    authenticateAdministrator,
+    requireAdministratorRole(
+      'ELECTION_ADMIN',
+      'AUDITOR'
+    ),
+    adminIntegrityLimiter,
+    (req, res) => {
+      try {
+        const integrity = verifyBallotChain(db);
+
+        const counts = db
+          .prepare(`
+            SELECT
+              (
+                SELECT COUNT(*)
+                FROM voter_election_participation
+              ) AS participation_records,
+              (
+                SELECT COUNT(*)
+                FROM ballots
+              ) AS anonymous_ballots,
+              (
+                SELECT COUNT(*)
+                FROM voters
+              ) AS registered_voters
+          `)
+          .get();
+
+        const electionConsistency = db
+          .prepare(`
+            SELECT
+              e.id AS election_id,
+              e.title,
+              e.status,
+              (
+                SELECT COUNT(*)
+                FROM voter_election_participation AS p
+                WHERE p.election_id = e.id
+              ) AS participation_records,
+              (
+                SELECT COUNT(*)
+                FROM ballots AS b
+                WHERE b.election_id = e.id
+              ) AS anonymous_ballots
+            FROM elections AS e
+            ORDER BY e.id DESC
+          `)
+          .all()
+          .map((election) => ({
+            ...election,
+            difference:
+              Number(election.participation_records) -
+              Number(election.anonymous_ballots),
+            counts_consistent:
+              Number(election.participation_records) ===
+              Number(election.anonymous_ballots),
+          }));
+
+        const participationColumns = db
+          .prepare(`
+            PRAGMA table_info(
+              voter_election_participation
+            )
+          `)
+          .all();
+
+        const participationPrimaryKey =
+          participationColumns
+            .filter((column) => Number(column.pk) > 0)
+            .sort((left, right) =>
+              Number(left.pk) - Number(right.pk)
+            )
+            .map((column) => column.name);
+
+        const duplicateVoteProtectionActive =
+          participationPrimaryKey.length === 2 &&
+          participationPrimaryKey[0] === 'voter_id' &&
+          participationPrimaryKey[1] === 'election_id';
+
+        const ballotColumns = db
+          .prepare('PRAGMA table_info(ballots)')
+          .all()
+          .map((column) =>
+            String(column.name).toLowerCase()
+          );
+
+        const forbiddenIdentityColumns = [
+          'voter_id',
+          'email',
+          'phone',
+          'phone_e164',
+          'full_name',
+        ];
+
+        const ballotAnonymityProtected =
+          forbiddenIdentityColumns.every(
+            (column) => !ballotColumns.includes(column)
+          );
+
+        const participationRecords = Number(
+          counts.participation_records || 0
+        );
+        const anonymousBallots = Number(
+          counts.anonymous_ballots || 0
+        );
+        const difference =
+          participationRecords - anonymousBallots;
+        const countsConsistent =
+          difference === 0 &&
+          electionConsistency.every(
+            (election) => election.counts_consistent
+          );
+
+        const allChecksPassed = Boolean(
+          integrity.valid &&
+          countsConsistent &&
+          duplicateVoteProtectionActive &&
+          ballotAnonymityProtected
+        );
+
+        return res.json({
+          checked_at: new Date().toISOString(),
+          all_checks_passed: allChecksPassed,
+          ballot_chain: {
+            valid: Boolean(integrity.valid),
+            ballots_checked: Number(
+              integrity.ballotsChecked || 0
+            ),
+            total_ballots: Number(
+              integrity.totalBallots || 0
+            ),
+            latest_hash: integrity.latestHash || null,
+          },
+          one_person_one_vote: {
+            participation_records: participationRecords,
+            anonymous_ballots: anonymousBallots,
+            difference,
+            counts_consistent: countsConsistent,
+            duplicate_vote_constraint_active:
+              duplicateVoteProtectionActive,
+          },
+          privacy: {
+            ballot_anonymity_protected:
+              ballotAnonymityProtected,
+          },
+          voters: {
+            registered: Number(
+              counts.registered_voters || 0
+            ),
+          },
+          election_consistency: electionConsistency,
+        });
+      } catch (err) {
+        console.error(
+          'administrator security overview error:',
+          err
+        );
+
+        return res.status(500).json({
+          error:
+            'Unable to complete the security overview.',
+        });
+      }
+    }
+  );
+
+  // GET /api/admin/elections
+  router.get(
+    '/elections',
+    authenticateAdministrator,
+    requireAdministratorRole(
+      'ELECTION_ADMIN',
+      'AUDITOR'
+    ),
+    (req, res) => {
+      try {
+        const elections = db
+          .prepare(`
+            SELECT
+              e.id,
+              e.title,
+              e.constituency,
+              e.status,
+              e.created_at,
+              (
+                SELECT COUNT(*)
+                FROM candidates AS c
+                WHERE c.election_id = e.id
+              ) AS candidate_count,
+              (
+                SELECT COUNT(*)
+                FROM ballots AS b
+                WHERE b.election_id = e.id
+              ) AS ballot_count
+            FROM elections AS e
+            ORDER BY e.id DESC
+          `)
+          .all();
+
+        return res.json(elections);
+      } catch (err) {
+        console.error(
+          'administrator elections list error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  const createElectionTransaction = db.transaction(
+    ({ title, constituency }) => {
+      const duplicate = db
+        .prepare(`
+          SELECT id
+          FROM elections
+          WHERE
+            LOWER(TRIM(title)) = LOWER(TRIM(?))
+            AND LOWER(TRIM(constituency)) =
+                LOWER(TRIM(?))
+            AND status != 'CLOSED'
+        `)
+        .get(title, constituency);
+
+      if (duplicate) {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            'A non-closed election with this title and constituency already exists.',
+        };
+      }
+
+      const result = db
+        .prepare(`
+          INSERT INTO elections (
+            title,
+            constituency,
+            status
+          )
+          VALUES (?, ?, 'UPCOMING')
+        `)
+        .run(title, constituency);
+
+      return {
+        election: db
+          .prepare(`
+            SELECT
+              id,
+              title,
+              constituency,
+              status,
+              created_at
+            FROM elections
+            WHERE id = ?
+          `)
+          .get(Number(result.lastInsertRowid)),
+      };
+    }
+  );
+
+  // POST /api/admin/elections
+  router.post(
+    '/elections',
+    authenticateAdministrator,
+    requireAdministratorRole('ELECTION_ADMIN'),
+    (req, res) => {
+      const validation =
+        createElectionSchema.safeParse(req.body);
+
+      if (!validation.success) {
+        return sendValidationError(
+          res,
+          validation.error
+        );
+      }
+
+      try {
+        const result =
+          createElectionTransaction.immediate({
+            title: validation.data.title,
+            constituency:
+              validation.data.constituency,
+          });
+
+        if (result.errorStatus) {
+          return res
+            .status(result.errorStatus)
+            .json({
+              error: result.errorMessage,
+            });
+        }
+
+        return res.status(201).json({
+          message:
+            'Election created successfully.',
+          election: result.election,
+        });
+      } catch (err) {
+        if (err && err.code === 'SQLITE_BUSY') {
+          return res.status(503).json({
+            error:
+              'Election service is temporarily busy. Please try again.',
+          });
+        }
+
+        console.error(
+          'administrator election creation error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  // GET /api/admin/elections/:electionId/candidates
+  router.get(
+    '/elections/:electionId/candidates',
+    authenticateAdministrator,
+    requireAdministratorRole(
+      'ELECTION_ADMIN',
+      'AUDITOR'
+    ),
+    (req, res) => {
+      const electionId = parsePositiveId(
+        req.params.electionId
+      );
+
+      if (electionId === null) {
+        return res.status(400).json({
+          error: 'Invalid election ID.',
+        });
+      }
+
+      try {
+        const election = db
+          .prepare(`
+            SELECT
+              id,
+              title,
+              constituency,
+              status
+            FROM elections
+            WHERE id = ?
+          `)
+          .get(electionId);
+
+        if (!election) {
+          return res.status(404).json({
+            error: 'Election not found.',
+          });
+        }
+
+        const candidates = db
+          .prepare(`
+            SELECT
+              id,
+              election_id,
+              name,
+              party
+            FROM candidates
+            WHERE election_id = ?
+            ORDER BY id
+          `)
+          .all(electionId);
+
+        return res.json({
+          election,
+          candidates,
+        });
+      } catch (err) {
+        console.error(
+          'administrator candidates list error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  const createCandidateTransaction = db.transaction(
+    ({ electionId, name, party }) => {
+      const election = db
+        .prepare(`
+          SELECT
+            id,
+            title,
+            constituency,
+            status
+          FROM elections
+          WHERE id = ?
+        `)
+        .get(electionId);
+
+      if (!election) {
+        return {
+          errorStatus: 404,
+          errorMessage: 'Election not found.',
+        };
+      }
+
+      if (election.status !== 'UPCOMING') {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            'Candidates can only be added while an election is UPCOMING.',
+        };
+      }
+
+      const duplicateCandidate = db
+        .prepare(`
+          SELECT id
+          FROM candidates
+          WHERE
+            election_id = ?
+            AND LOWER(TRIM(name)) =
+                LOWER(TRIM(?))
+            AND LOWER(TRIM(party)) =
+                LOWER(TRIM(?))
+        `)
+        .get(electionId, name, party);
+
+      if (duplicateCandidate) {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            'This candidate is already registered for the election.',
+        };
+      }
+
+      const candidateCount = db
+        .prepare(`
+          SELECT COUNT(*) AS count
+          FROM candidates
+          WHERE election_id = ?
+        `)
+        .get(electionId).count;
+
+      if (candidateCount >= 50) {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            'This election has reached the maximum of 50 candidates.',
+        };
+      }
+
+      const result = db
+        .prepare(`
+          INSERT INTO candidates (
+            election_id,
+            name,
+            party
+          )
+          VALUES (?, ?, ?)
+        `)
+        .run(electionId, name, party);
+
+      return {
+        candidate: {
+          id: Number(result.lastInsertRowid),
+          election_id: electionId,
+          name,
+          party,
+        },
+      };
+    }
+  );
+
+  // POST /api/admin/elections/:electionId/candidates
+  router.post(
+    '/elections/:electionId/candidates',
+    authenticateAdministrator,
+    requireAdministratorRole('ELECTION_ADMIN'),
+    (req, res) => {
+      const electionId = parsePositiveId(
+        req.params.electionId
+      );
+
+      if (electionId === null) {
+        return res.status(400).json({
+          error: 'Invalid election ID.',
+        });
+      }
+
+      const validation =
+        createCandidateSchema.safeParse(req.body);
+
+      if (!validation.success) {
+        return sendValidationError(
+          res,
+          validation.error
+        );
+      }
+
+      try {
+        const result =
+          createCandidateTransaction.immediate({
+            electionId,
+            name: validation.data.name,
+            party: validation.data.party,
+          });
+
+        if (result.errorStatus) {
+          return res
+            .status(result.errorStatus)
+            .json({
+              error: result.errorMessage,
+            });
+        }
+
+        return res.status(201).json({
+          message:
+            'Candidate added successfully.',
+          candidate: result.candidate,
+        });
+      } catch (err) {
+        if (err && err.code === 'SQLITE_BUSY') {
+          return res.status(503).json({
+            error:
+              'Election service is temporarily busy. Please try again.',
+          });
+        }
+
+        console.error(
+          'administrator candidate creation error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  const updateElectionStatus = db.transaction(
+    ({ electionId, requestedStatus }) => {
+      const election = db
+        .prepare(`
+          SELECT
+            id,
+            title,
+            constituency,
+            status
+          FROM elections
+          WHERE id = ?
+        `)
+        .get(electionId);
+
+      if (!election) {
+        return {
+          errorStatus: 404,
+          errorMessage: 'Election not found.',
+        };
+      }
+
+      const allowedTargets =
+        allowedStatusTransitions[election.status];
+
+      if (
+        !allowedTargets ||
+        !allowedTargets.has(requestedStatus)
+      ) {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            `Election status cannot change from ${election.status} to ${requestedStatus}.`,
+        };
+      }
+
+      if (requestedStatus === 'ACTIVE') {
+        const candidateCount = db
+          .prepare(`
+            SELECT COUNT(*) AS count
+            FROM candidates
+            WHERE election_id = ?
+          `)
+          .get(electionId).count;
+
+        if (candidateCount < 2) {
+          return {
+            errorStatus: 409,
+            errorMessage:
+              'At least two candidates are required before activating an election.',
+          };
+        }
+      }
+
+      if (requestedStatus === 'CLOSED') {
+        const integrity =
+          verifyBallotChain(db);
+
+        if (!integrity.valid) {
+          return {
+            errorStatus: 409,
+            errorMessage:
+              'Election cannot be closed because ballot-chain integrity verification failed.',
+          };
+        }
+      }
+
+      const updateResult = db
+        .prepare(`
+          UPDATE elections
+          SET status = ?
+          WHERE id = ? AND status = ?
+        `)
+        .run(
+          requestedStatus,
+          electionId,
+          election.status
+        );
+
+      if (updateResult.changes !== 1) {
+        return {
+          errorStatus: 409,
+          errorMessage:
+            'Election status changed concurrently. Please try again.',
+        };
+      }
+
+      return {
+        election: {
+          ...election,
+          status: requestedStatus,
+        },
+      };
+    }
+  );
+
+  // PATCH /api/admin/elections/:electionId/status
+  router.patch(
+    '/elections/:electionId/status',
+    authenticateAdministrator,
+    requireAdministratorRole('ELECTION_ADMIN'),
+    (req, res) => {
+      const electionId = parsePositiveId(
+        req.params.electionId
+      );
+
+      if (electionId === null) {
+        return res.status(400).json({
+          error: 'Invalid election ID.',
+        });
+      }
+
+      const validation =
+        electionStatusSchema.safeParse(req.body);
+
+      if (!validation.success) {
+        return sendValidationError(
+          res,
+          validation.error
+        );
+      }
+
+      try {
+        const result =
+          updateElectionStatus.immediate({
+            electionId,
+            requestedStatus:
+              validation.data.status,
+          });
+
+        if (result.errorStatus) {
+          return res
+            .status(result.errorStatus)
+            .json({
+              error: result.errorMessage,
+            });
+        }
+
+        return res.json({
+          message:
+            'Election status updated successfully.',
+          election: result.election,
+        });
+      } catch (err) {
+        if (err && err.code === 'SQLITE_BUSY') {
+          return res.status(503).json({
+            error:
+              'Election service is temporarily busy. Please try again.',
+          });
+        }
+
+        console.error(
+          'election status update error:',
+          err
+        );
+
+        return res.status(500).json({
+          error: 'Server error.',
+        });
+      }
+    }
+  );
+
+  return router;
+}
+
+module.exports = {
+  createAdminRouter,
+};

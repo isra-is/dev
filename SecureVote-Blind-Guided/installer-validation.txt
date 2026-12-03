@@ -1,0 +1,4 @@
+All files and receipt variants parse successfully; dependencies for the selected receipt version are present.
+All nine reviewed-source/receipt combinations pass simulated upgrade, idempotence and exact restore checks.
+Unknown app edits, unknown session security code, and unknown receipt versions are rejected before any writes.
+All three receipt variants preserve the original vote authorization and blockchain code; payload hashes verified. Windows PowerShell was not executed in this environment.

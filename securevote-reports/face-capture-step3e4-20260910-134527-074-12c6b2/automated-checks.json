@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "Missing approved reference blocks enrolment",
+    "SUSPENDED registry record blocks enrolment without inserting a template",
+    "REVOKED registry record blocks enrolment without inserting a template",
+    "Nonmatching synthetic descriptor blocks enrolment",
+    "Damaged encrypted reference fails closed",
+    "Matching synthetic descriptor enrols once; retry preserves the existing record",
+    "Centred pose validation uses the same snapshot returned for descriptor extraction",
+    "No face, multiple faces and turned pose reject capture and clear the canvas",
+    "409 missing reference is not shown as successful enrolment",
+    "409 existing enrolment requires confirmation from status endpoint",
+    "Failed status lookup and malformed success never report enrolled",
+    "Expired session and successful creation are distinguished",
+    "Complete React JSX screen parsed successfully"
+  ],
+  "limitation": "Synthetic vectors and mocked camera frames; real camera accuracy not established."
+}

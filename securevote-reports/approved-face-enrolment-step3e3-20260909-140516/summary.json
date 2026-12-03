@@ -1,0 +1,15 @@
+{
+    "step":  "3E3",
+    "passed":  true,
+    "installed_at":  "2026-09-09T14:05:29.7036983+05:30",
+    "approved_reference_required":  true,
+    "mismatched_live_face_blocked":  true,
+    "matched_live_face_accepted":  true,
+    "exact_similarity_exposed_to_voter":  false,
+    "existing_live_records_changed":  false,
+    "raw_photos_stored":  false,
+    "ballot_chain_valid":  true,
+    "ballots_checked":  2,
+    "foreign_key_errors":  0,
+    "sqlite_quick_check":  "ok"
+}

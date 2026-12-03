@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Optional isolated face-flow test dependencies; not installed into SecureVote.",
+  "devDependencies": {
+    "react": "19.1.0",
+    "react-test-renderer": "19.1.0",
+    "@babel/core": "7.29.7",
+    "@babel/plugin-transform-react-jsx": "7.29.7",
+    "@babel/plugin-transform-modules-commonjs": "7.29.7"
+  }
+}

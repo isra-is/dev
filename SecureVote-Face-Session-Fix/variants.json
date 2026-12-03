@@ -1,0 +1,58 @@
+[
+  {
+    "path": "src/screens/ReviewVoteScreen.js",
+    "new": "c1f126f77f9aa6c315521feb8a8426acfabb1b511faa1fd6f2cec8bb3583ca04",
+    "allowed": [
+      "c1f126f77f9aa6c315521feb8a8426acfabb1b511faa1fd6f2cec8bb3583ca04",
+      "72ee1e14a488e23d21e5e6f702806ae7b9ec2bf4178d2481e4dbc4122c720485"
+    ]
+  },
+  {
+    "path": "src/screens/ReviewVoteScreen.js",
+    "new": "cd297b5bcca953fa5ddc310b295171d4e3e58a5d94b709d43a885886c005e80c",
+    "allowed": [
+      "cd297b5bcca953fa5ddc310b295171d4e3e58a5d94b709d43a885886c005e80c",
+      "c84dee5644ef07f2eba4ea2a46d499ce1110988e993e13f5d69a737bd244070b"
+    ]
+  },
+  {
+    "path": "src/screens/ReviewVoteScreen.js",
+    "new": "0ee571cda027e7f895a5ef10142f8526a2ac1937652ffc0b1e7c14a233216f18",
+    "allowed": [
+      "0ee571cda027e7f895a5ef10142f8526a2ac1937652ffc0b1e7c14a233216f18",
+      "1434711ffb5104209cc48db41097cbb9558949c1472219e855ca6ec7f472b0af"
+    ]
+  },
+  {
+    "path": "src/screens/ReviewVoteScreen.js",
+    "new": "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70",
+    "allowed": [
+      "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70",
+      "5ea63dde179ed9c27a627945c2922b52e12928f62e4ba705f23afd426aefeabb"
+    ]
+  },
+  {
+    "path": "src/security/SecureVotingSession.js",
+    "new": "a73e2860960a658b30e586094699519f47ea12004797ab1719f665b1e5235538",
+    "allowed": [
+      "a73e2860960a658b30e586094699519f47ea12004797ab1719f665b1e5235538",
+      "49858cacd425a338b495b0ebf1c648eab77988cbd56e4ad4f84808a709c2e681"
+    ]
+  },
+  {
+    "path": "src/security/SecureVotingSession.js",
+    "new": "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391",
+    "allowed": [
+      "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391",
+      "95565875381531e726260b1f50198aadf14ca09731367f8c7ffcfd770a5d9d2b"
+    ]
+  },
+  {
+    "path": "src/security/VotingCameraGuard.js",
+    "new": "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2",
+    "allowed": [
+      "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2",
+      null
+    ]
+  }
+]

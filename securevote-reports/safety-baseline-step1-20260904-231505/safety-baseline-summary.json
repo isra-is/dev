@@ -1,0 +1,203 @@
+﻿{
+    "GeneratedAt":  "2026-09-04T23:15:06.4314658+05:30",
+    "RoadmapStep":  "Step 1 - Safety Baseline",
+    "BaselinePassed":  true,
+    "RequiredChecksPassed":  25,
+    "RequiredChecksTotal":  25,
+    "PendingRoadmapItems":  1,
+    "BackupPath":  "C:\\dev\\securevote-backups\\safety-baseline-step1-20260904-231505",
+    "ReportPath":  "C:\\dev\\securevote-reports\\safety-baseline-step1-20260904-231505",
+    "Counts":  {
+                   "voters":  2,
+                   "administrators":  1,
+                   "elections":  1,
+                   "candidates":  3,
+                   "participationRecords":  2,
+                   "anonymousBallots":  2,
+                   "auditEntries":  22
+               },
+    "Checks":  [
+                   {
+                       "Category":  "Database",
+                       "Check":  "SQLite database integrity",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "SQLite integrity_check result: True."
+                   },
+                   {
+                       "Category":  "Database",
+                       "Check":  "Foreign-key integrity",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "No foreign-key violations: True."
+                   },
+                   {
+                       "Category":  "Voting",
+                       "Check":  "One person, one vote database constraint",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Participation uses a composite primary key for voter and election."
+                   },
+                   {
+                       "Category":  "Privacy",
+                       "Check":  "Anonymous ballot schema",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "The ballots table does not contain a voter_id column."
+                   },
+                   {
+                       "Category":  "Integrity",
+                       "Check":  "Ballot hash chain",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Ballots checked: 2; total ballots: 2."
+                   },
+                   {
+                       "Category":  "Audit",
+                       "Check":  "Administrator audit hash chain",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Audit entries checked: 22."
+                   },
+                   {
+                       "Category":  "Audit",
+                       "Check":  "Append-only audit triggers",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Both update-prevention and delete-prevention triggers exist."
+                   },
+                   {
+                       "Category":  "Eligibility",
+                       "Check":  "Voter verification coverage",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Missing verification records: 0."
+                   },
+                   {
+                       "Category":  "Authentication",
+                       "Check":  "Password hashes stored instead of plaintext",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Invalid voter hashes: 0; invalid administrator hashes: 0."
+                   },
+                   {
+                       "Category":  "Authentication",
+                       "Check":  "OTP digests have the expected length",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Invalid OTP digest records: 0."
+                   },
+                   {
+                       "Category":  "Voting",
+                       "Check":  "Participation and anonymous ballot counts match",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Elections checked: 1."
+                   },
+                   {
+                       "Category":  "Backend",
+                       "Check":  "Security middleware configured",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Helmet, rate limiting, JSON size limit, and technology-header removal were inspected."
+                   },
+                   {
+                       "Category":  "Authorization",
+                       "Check":  "Administrator role checks configured",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Administrator authentication and role middleware are present."
+                   },
+                   {
+                       "Category":  "Eligibility",
+                       "Check":  "Voting route checks verified status",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "The voter election/voting flow checks the verification record."
+                   },
+                   {
+                       "Category":  "Session",
+                       "Check":  "Access tokens have an expiry",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "The authentication module contains token-expiry configuration."
+                   },
+                   {
+                       "Category":  "Database",
+                       "Check":  "SQLite safety pragmas configured",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Foreign keys, WAL mode, and busy timeout are configured."
+                   },
+                   {
+                       "Category":  "Secrets",
+                       "Check":  "Sensitive backend files are ignored",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  ".gitignore should exclude .env, database files, and node_modules."
+                   },
+                   {
+                       "Category":  "Secrets",
+                       "Check":  "Configured signing secrets are at least 32 bytes",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Secret variables checked without displaying values: 3."
+                   },
+                   {
+                       "Category":  "OTP",
+                       "Check":  "Development OTP cannot run in production",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "The backend refuses console OTP delivery when NODE_ENV is production."
+                   },
+                   {
+                       "Category":  "Roadmap",
+                       "Check":  "Real OTP delivery configured",
+                       "Passed":  false,
+                       "Level":  "INFORMATION",
+                       "Evidence":  "Current delivery mode: console. Real delivery belongs to Roadmap Step 2."
+                   },
+                   {
+                       "Category":  "Session",
+                       "Check":  "Frontend uses one administrator token key",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "adminToken references: 9; obsolete adminAccessToken references: 0."
+                   },
+                   {
+                       "Category":  "Runtime",
+                       "Check":  "Backend health endpoint is reachable",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "GET /api/health returned HTTP 200."
+                   },
+                   {
+                       "Category":  "Runtime",
+                       "Check":  "Security headers are returned",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Checked technology disclosure, MIME sniffing, content security, and referrer headers."
+                   },
+                   {
+                       "Category":  "Runtime",
+                       "Check":  "CORS allows the app and blocks an untrusted origin",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Local Expo web origin was allowed; an untrusted example origin received no allow-origin header."
+                   },
+                   {
+                       "Category":  "Authorization",
+                       "Check":  "Protected endpoints reject missing tokens",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Protected endpoints tested: 8."
+                   },
+                   {
+                       "Category":  "Results",
+                       "Check":  "Active-election results remain locked",
+                       "Passed":  true,
+                       "Level":  "REQUIRED",
+                       "Evidence":  "Active election result request returned HTTP 403."
+                   }
+               ]
+}

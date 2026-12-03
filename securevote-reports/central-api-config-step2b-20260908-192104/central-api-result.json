@@ -1,0 +1,15 @@
+﻿{
+    "completed_at":  "2026-09-08T19:21:14.1272631+05:30",
+    "project_root":  "C:\\dev\\voting-app",
+    "central_config":  "src\\config\\api.js",
+    "environment_override":  "EXPO_PUBLIC_API_URL",
+    "connected_screens":  13,
+    "web_fallback":  "http://localhost:4000",
+    "native_fallback":  "http://10.145.149.87:4000",
+    "endpoint_markers_preserved":  true,
+    "javascript_syntax_passed":  true,
+    "expo_doctor_passed":  true,
+    "web_export_passed":  true,
+    "backup_root":  "C:\\dev\\securevote-backups\\central-api-config-step2b-20260908-192104",
+    "report_root":  "C:\\dev\\securevote-reports\\central-api-config-step2b-20260908-192104"
+}

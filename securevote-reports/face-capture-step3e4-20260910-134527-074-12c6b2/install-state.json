@@ -1,0 +1,44 @@
+{
+  "already": false,
+  "targets": [
+    "C:\\dev\\backend\\identity_reference_match_service.js",
+    "C:\\dev\\voting-app\\src\\screens\\FaceEnrollmentScreen.js"
+  ],
+  "protected": {
+    "C:\\dev\\backend\\admin_routes.js": "06f32cd593d470824d874e0a5b53f0ad7dd2cdcb7e5b9998981f191a460069a3",
+    "C:\\dev\\backend\\auth.js": "0c07715affe957075e63455d8d439cbfd4b9a6fb74898deb43982c3dd60fc1b4",
+    "C:\\dev\\backend\\ballot_integrity.js": "d9f30afb07bff38888a872752490bc7014cd04d4042457457052518038e5b842",
+    "C:\\dev\\backend\\blockchain_routes.js": "255252ae81eb70479855c82bcb31c38da9bd87fbdaa4a1687198cbb9414323a9",
+    "C:\\dev\\backend\\blockchain_schema.js": "6776aff413dbbf05a4c309e652de737388ee883a2edbcd41acc42673f95618e5",
+    "C:\\dev\\backend\\blockchain_service.js": "ee4e1316e1ea61adaf4253cf51209eb9cc182ddb045175b8f7177b6aef527ce3",
+    "C:\\dev\\backend\\check_tables.js": "dbd3c3611b9a59cfc0bf27f501924cd434f003ca39c5383ce585f689d43b2143",
+    "C:\\dev\\backend\\check_voters.js": "7da20ebc94182902e6af71e675a0d017e88f74cc15ec08e5d9f2e07cc09067c4",
+    "C:\\dev\\backend\\create_admin.js": "54acab8955784dde31b64a3b6bfa96f457aec8eb6188c6dd41084a11cf380c2b",
+    "C:\\dev\\backend\\db.js": "4f69072d4dd942d1cf7a2edc0ee090742cf36b278143f7e8ebd883c5c75979d8",
+    "C:\\dev\\backend\\eligible_voter_registration.js": "b1d2555be8fb98d1113dda5e477e7799efab1bb549d0af91de9da30751078d2c",
+    "C:\\dev\\backend\\eligible_voter_registry.js": "4f9f2ff131c3eb54f72caac83b59066e11c816ebd321bd480e61762814295e6f",
+    "C:\\dev\\backend\\face_enrollment_routes.js": "45c67c0180a07c4942b259b72c409809b703f275d38c6c4a8dbcd7020c88c2e1",
+    "C:\\dev\\backend\\face_enrollment_schema.js": "78a818fe2007d25b2904d76ce3d7f30ff38c37ea4276a24df5ecf967711bfc86",
+    "C:\\dev\\backend\\face_enrollment_service.js": "a3841f204c8377d1434580d072066c804d34c05af72b4ee7775d823d44b5500a",
+    "C:\\dev\\backend\\identity_reference_schema.js": "f0cbded64e5ad8ea6baa2d3feba6b1419e9e63b8a495a5b5f014952a4253abf1",
+    "C:\\dev\\backend\\identity_reference_service.js": "f83bc4e9abf08d2c43f774fa263078e8c1c0324086baf5fcb783bf9f469acc43",
+    "C:\\dev\\backend\\seed_election.js": "7aa0e2ec9e887a3054b19eea8cddb0d0842cc7ade951c853702783133b82d039",
+    "C:\\dev\\backend\\server.js": "f22ad5a86a474d0031a73589858935f1a618acd183c8671be5d476d12634d2a6",
+    "C:\\dev\\backend\\verify_face_storage.js": "979a2871199851b33fe1c44361368cdf4b7adbf35157f6f5cd932dc3a9842781",
+    "C:\\dev\\backend\\.env": "40f779652cdf8ca303ac4aa9fdff8aa912841543e9b3f3d0380d2255b7491bad",
+    "C:\\dev\\backend\\voting.db": "bf0dba79dccca2196a9ba94e5eb6ee7e23573ad61d19b55f0ee1d91374e7963a",
+    "C:\\dev\\backend\\voting.db-wal": "cb04929bee9e47844d86a33b9d7700cdf4b039b34be539db2d5831bdd6306acd",
+    "C:\\dev\\backend\\voting.db-shm": "694acb4ad720de1411fe65363a3245efab35dbab5a71ed3ae3c4e542c02c03f4",
+    "C:\\dev\\backend\\package.json": "57b9750bf1ae8098049b829771b9b416f3a8932639713b0d6bf4e758fd0ff403",
+    "C:\\dev\\backend\\package-lock.json": "10c19b66db575af002653439b1a7e354fc1fb0413abb4b6e7a567908a721ae1e",
+    "C:\\dev\\voting-app\\App.js": "1d1abb8316a13e8f0d9529b584961874b2e695487dcadf4a750f8bd514df0efc",
+    "C:\\dev\\voting-app\\app.json": "a5b0e4c8781d82cb684c967aa53bb33299e2f42ea4b1e4c16f713aeeb0ba9814",
+    "C:\\dev\\voting-app\\package.json": "1c07a1f9590499a199faac7c2e15416047d5bd88e2283496a72e917db9a10d9e",
+    "C:\\dev\\voting-app\\package-lock.json": "7c9b091ad62fc4362e04aeaeefe3008f1e40f6d1364763e48fb2d52aebcca041",
+    "C:\\dev\\voting-app\\src\\config\\api.js": "7ac12ba36a507cb25d61d681116d29dec0816250b197fda6c7c99960fc89e7da"
+  },
+  "originals": [
+    "452cc7a9b47d67100b8130de3f37f72d6cc0bec805d5c7938a39bbaa46fa6b8f",
+    "4dfb2fe868f75d141447699bfc3eef5b77a3eab314f63611c2e367e97378f0ce"
+  ]
+}

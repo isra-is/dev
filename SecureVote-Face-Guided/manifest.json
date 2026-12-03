@@ -1,0 +1,93 @@
+{
+  "version": "2026-10-08",
+  "files": [
+    {
+      "path": "src/accessibility/FaceCheckCopy.js",
+      "new": "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+      "allowed": [
+        "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        null
+      ]
+    },
+    {
+      "path": "src/accessibility/GuideCopy.js",
+      "new": "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+      "allowed": [
+        "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+      ]
+    },
+    {
+      "path": "src/accessibility/GuidedFaceCheck.js",
+      "new": "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+      "allowed": [
+        "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+        null
+      ]
+    },
+    {
+      "path": "src/screens/FaceEnrollmentScreen.js",
+      "new": "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+      "allowed": [
+        "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+        "2021b15f3899a8b063f58f1c490cdbf6c311d53a38f50c2d65dd70ae2ef70b68",
+        "0cd1955357ed476b2eec23e3dea537a271211fb4c70dd9d2208726a263d6c09d",
+        "f8237634a92329a4021cd12bdb08a26e152aa78bf79c8b7e6f7d3982df343034"
+      ]
+    },
+    {
+      "path": "src/security/FaceCheckPolicy.js",
+      "new": "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+      "allowed": [
+        "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+        null
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "path": "src/accessibility/AccessibilitySettings.js",
+      "allowed": [
+        "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d"
+      ]
+    },
+    {
+      "path": "src/accessibility/CameraGuidance.js",
+      "allowed": [
+        "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699"
+      ]
+    },
+    {
+      "path": "src/security/FaceCaptureV2.js",
+      "allowed": [
+        "cb8948c6894da290c975d8408165972ec75725bff1c14724072a21ed7ea50011"
+      ]
+    },
+    {
+      "path": "src/security/SecureVotingSession.js",
+      "allowed": [
+        "a73e2860960a658b30e586094699519f47ea12004797ab1719f665b1e5235538",
+        "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391"
+      ]
+    },
+    {
+      "path": "src/security/VotingCameraGuard.js",
+      "allowed": [
+        "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2"
+      ]
+    },
+    {
+      "path": "src/screens/ReviewVoteScreen.js",
+      "allowed": [
+        "0ee571cda027e7f895a5ef10142f8526a2ac1937652ffc0b1e7c14a233216f18",
+        "1abea77b42d32eb9d8487ed8618bd54de0ecb0c014e819bc9d9c15404cc9e1b6",
+        "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70",
+        "71947eb9781291ba6d3afa4fc6a141109da9cdcdb3db5f04da7fa0a294cb8f59",
+        "8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68",
+        "b5d488c95efe0f37fb0d15d1c1f3d9760ec576ad7967d7515de39b56bb1bd2c3",
+        "bca3b432a499e8b2911b526acdac200b2193587acb4494bf521131e96b94c1ee",
+        "c1f126f77f9aa6c315521feb8a8426acfabb1b511faa1fd6f2cec8bb3583ca04",
+        "cd297b5bcca953fa5ddc310b295171d4e3e58a5d94b709d43a885886c005e80c"
+      ]
+    }
+  ]
+}

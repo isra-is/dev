@@ -1,0 +1,18 @@
+﻿{
+    "completed_at":  "2026-09-09T09:42:44.6483247+05:30",
+    "protected_post_endpoint_added":  true,
+    "voter_id_format":  "9AA99AA999",
+    "example_voter_id":  "4DM23IC024",
+    "frontend_position_filtering":  true,
+    "automatic_uppercase":  true,
+    "duplicate_registry_id_blocked":  true,
+    "admin_audit_action":  "ELIGIBLE_VOTER_ADDED",
+    "live_database_modified_by_install":  false,
+    "existing_registry_rows":  2,
+    "ballot_chain_valid":  true,
+    "ballots_checked":  2,
+    "foreign_key_errors":  0,
+    "sqlite_quick_check":  "ok",
+    "backup_root":  "C:\\dev\\securevote-backups\\admin-eligible-post-step3d1b-20260909-094232",
+    "report_root":  "C:\\dev\\securevote-reports\\admin-eligible-post-step3d1b-20260909-094232"
+}

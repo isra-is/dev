@@ -1,0 +1,52 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "voting-app/src/screens/ReviewVoteScreen.js",
+        "new":  "8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68"
+    },
+    {
+        "existed":  true,
+        "path":  "backend/server.js",
+        "new":  "61c904bd08cbc211c9d287bc338632ead302d3f75b05a95ea584f04e02a3c2b4"
+    },
+    {
+        "existed":  true,
+        "path":  "backend/blockchain_service.js",
+        "new":  "c2b19025b05b380bb7eb0bb236187b165e043fbc2df20906ff86b843960ec8ec"
+    },
+    {
+        "existed":  false,
+        "path":  "backend/receipt_merkle.js",
+        "new":  "d79936c87de58d1c3c46734f62b41f1ddcaf7281589e7080778a0f1726023225"
+    },
+    {
+        "existed":  false,
+        "path":  "backend/receipt_blockchain_routes.js",
+        "new":  "a3aab98aa7cdc21a4c1cef9f6af493cee9ce040c99ccd0a566188b36a97461c8"
+    },
+    {
+        "existed":  false,
+        "path":  "voting-app/src/blockchain/ProofCopy.js",
+        "new":  "22d94c1038eae7f636f740f1aa995e753f8eec2ad68eb1a4e4d2adbd9f9eb56a"
+    },
+    {
+        "existed":  false,
+        "path":  "voting-app/src/blockchain/ReceiptBlockchainProof.js",
+        "new":  "ff939f8fc3cbcf86736e3c2fd596b99e24f4f5cf5ae20cc2de1417113a986728"
+    },
+    {
+        "existed":  false,
+        "path":  "voting-app/public/securevote-proof/verifier.js",
+        "new":  "d12e76d39ebb77f10af530764769e71bf1d66ae06376381e97ff5af1a5548115"
+    },
+    {
+        "existed":  false,
+        "path":  "voting-app/public/securevote-proof/THIRD-PARTY-NOTICES.txt",
+        "new":  "b47974605c542829f5e22d8327363c307d90bd0e9869624a9c7341d0996593e7"
+    },
+    {
+        "existed":  false,
+        "path":  "backend/Verify-Receipt-Proof.cjs",
+        "new":  "795a79534bb012a054e65bd27288a567022c55f9040d974d5122021ebc4ed813"
+    }
+]

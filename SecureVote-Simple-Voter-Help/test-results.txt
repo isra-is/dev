@@ -1,0 +1,68 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ all seven languages contain complete assistance copy (4.850335ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ admin and unknown routes cannot speak, including forced requests (475.842444ms)
+An update to AccessibilityProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ route transition stops speech immediately and clears repeat history (406.024885ms)
+An update to AccessibilityProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reader mode suppresses forced app speech and clears existing audio (301.764947ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ preference loading cannot overwrite a newer user choice (253.480777ms)
+✔ invalid saved preferences fail to the off state (4.743804ms)
+✔ next and previous skip disabled controls and never wrap at the end (1.55226ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ private selection needs confirmation and a changed choice cannot replay stale text (270.970328ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ feedback is opt-in and never runs on admin routes (134.346373ms)
+✔ speech highlighting accepts actual engine start/end word boundaries (1.385696ms)
+An update to AccessibilityProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ native screen-reader detection silences app speech without disabling assistance (215.895771ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ landing changes the highlighted control at the spoken registration phrase without activating it (392.646748ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ field help never reads typed passwords or codes and cannot submit the form (279.724022ms)
+✔ all seven languages have complete simple controls and tutorial steps (2.404084ms)
+✔ speech spans reject stale, stopped and invalid boundaries (0.892408ms)
+✔ Urdu full stops split the narration into actual speech phrases (69.764239ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ simple Help keeps practice isolated and requires a separate review and confirmation (270.021348ms)
+✔ face instruction highlights the real current word and rejects old text (49.43207ms)
+✔ tutorial playback can stop in reader mode and reports a failed video (81.104566ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5078.598196

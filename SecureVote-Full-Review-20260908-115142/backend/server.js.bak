@@ -1,0 +1,139 @@
+
+  // server.js - SecureVote backend
+  // Provides: /api/health, /api/register
+
+  const express = require('express');
+  const cors = require('cors');
+  const bcrypt = require('bcrypt');
+  const { db } = require('./db');
+
+  const app = express();
+  app.use(cors());
+  app.use(express.json());
+
+  // GET /api/health - simple liveness check
+  app.get('/api/health', (req, res) => {
+    res.json({ status: 'ok', message: 'SecureVote backend is alive.' });
+  });
+
+  // POST /api/register - create a new voter account
+  // Body: { full_name, email, password, state, constituency }
+  app.post('/api/register', async (req, res) => {
+    try {
+      const { full_name, email, password, state, constituency } = req.body
+  || {};
+
+      if (!full_name || !email || !password || !state || !constituency) {
+        return res.status(400).json({ error: 'All fields are required.' });
+      }
+
+      const password_hash = await bcrypt.hash(password, 10);
+
+      const stmt = db.prepare(
+        'INSERT INTO voters (full_name, email, password_hash, state,constituency) VALUES (?, ?, ?, ?, ?)');
+      try {
+        const result = stmt.run(full_name, email, password_hash, state,
+  constituency);
+        return res.status(201).json({
+          id: result.lastInsertRowid,
+          full_name,
+          email,
+          state,
+          constituency,
+        });
+      } catch (err) {
+        if (String(err.message).includes('UNIQUE')) {
+          return res.status(409).json({ error: 'Email already registered.'
+  });
+        }
+        throw err;
+      }
+    } catch (err) {
+      console.error('register error:', err);
+      return res.status(500).json({ error: 'Server error.' });
+    }
+  });
+
+  // POST /api/login - verify password and return a simple session token
+  // Body: { email, password }
+  app.post('/api/login', async (req, res) => {
+    try {
+      const { email, password } = req.body || {};
+      if (!email || !password) {
+        return res.status(400).json({ error: 'Email and password required.'
+  });
+      }
+
+      const row = db.prepare('SELECT id, email, password_hash FROM voters WHERE email = ?').get(email);
+      if (!row) {
+        return res.status(401).json({ error: 'Invalid credentials.' });
+      }
+
+      const ok = await bcrypt.compare(password, row.password_hash);
+      if (!ok) {
+        return res.status(401).json({ error: 'Invalid credentials.' });
+      }
+
+      // Simple demo token = base64 of voter id. Real apps use JWT; that's a later step.
+      const token = Buffer.from('voter:' + row.id).toString('base64');
+
+      return res.json({
+        token: token,
+        voter: { id: row.id, email: row.email }
+      });
+    } catch (err) {
+      console.error('login error:', err);
+      return res.status(500).json({ error: 'Server error.' });
+    }
+  });
+  
+  // GET /api/me - return full voter profile using the Bearer token
+  // Header: Authorization: Bearer <token>
+  app.get('/api/me', (req, res) => {
+    try {
+      const auth = req.headers.authorization || '';
+      const m = auth.match(/^Bearer\s+(.+)$/i);
+      if (!m) return res.status(401).json({ error: 'Missing token.' });
+
+      let payload;
+      try {
+        payload = Buffer.from(m[1], 'base64').toString('utf8');
+      } catch (e) {
+        return res.status(401).json({ error: 'Invalid token.' });
+      }
+
+      if (!payload.startsWith('voter:')) {
+        return res.status(401).json({ error: 'Invalid token.' });
+      }
+      const voterId = parseInt(payload.slice('voter:'.length), 10);
+      if (!voterId) return res.status(401).json({ error: 'Invalid token.'
+  });
+
+      const row = db.prepare(
+        'SELECT id, full_name, email, state, constituency FROM voters WHERE id = ?'
+      ).get(voterId);
+      if (!row) return res.status(404).json({ error: 'Voter not found.' });
+
+      return res.json(row);
+    } catch (err) {
+      console.error('me error:', err);
+      return res.status(500).json({ error: 'Server error.' });
+    }
+  });
+  
+  // GET /api/elections - list all active elections
+  app.get('/api/elections', (req, res) => {
+    try {
+      const rows = db.prepare(
+        "SELECT id, title, constituency, status, created_at FROM elections WHERE status = 'ACTIVE' ORDER BY id"
+      ).all();
+      return res.json(rows);
+    } catch (err) {
+      console.error('elections error:', err);
+      return res.status(500).json({ error: 'Server error.' });
+    }
+  });
+  const PORT = 4000;
+  app.listen(PORT, () => {
+    console.log('SecureVote backend listening on http://localhost:' + PORT);
+  });

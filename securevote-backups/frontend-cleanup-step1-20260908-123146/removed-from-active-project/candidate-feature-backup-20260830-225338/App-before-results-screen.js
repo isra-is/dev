@@ -1,0 +1,637 @@
+// App.js - SecureVote application navigation
+
+import { StatusBar } from 'expo-status-bar';
+
+import {
+  Alert,
+  Image,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  useWindowDimensions,
+  View,
+} from 'react-native';
+
+import { Ionicons } from
+  '@expo/vector-icons';
+
+import { SafeAreaView } from
+  'react-native-safe-area-context';
+
+import {
+  NavigationContainer,
+  DefaultTheme,
+} from '@react-navigation/native';
+
+import { createNativeStackNavigator } from
+  '@react-navigation/native-stack';
+
+import LoginScreen from
+  './src/screens/LoginScreen';
+
+import RegisterScreen from
+  './src/screens/RegisterScreen';
+
+import DashboardScreen from
+  './src/screens/DashboardScreen';
+
+import CandidatesScreen from
+  './src/screens/CandidatesScreen';
+
+import ReviewVoteScreen from
+  './src/screens/ReviewVoteScreen';
+
+const Stack = createNativeStackNavigator();
+
+const colors = {
+  background: '#FFFDF8',
+  surface: '#FFFFFF',
+  primary: '#1769E8',
+  primaryDark: '#0F56C6',
+  text: '#102A43',
+  textMuted: '#62748A',
+  border: '#D7DEE8',
+  green: '#2EAE66',
+  orange: '#F59A3A',
+  danger: '#B42318',
+};
+
+const navigationTheme = {
+  ...DefaultTheme,
+
+  colors: {
+    ...DefaultTheme.colors,
+    primary: colors.primary,
+    background: colors.background,
+    card: colors.surface,
+    text: colors.text,
+    border: colors.border,
+    notification: colors.danger,
+  },
+};
+
+function LandingScreen({ navigation }) {
+  const { width } = useWindowDimensions();
+
+  const heroHeight = Math.min(
+    230,
+    Math.max(175, width * 0.55)
+  );
+
+  function showLanguages() {
+    Alert.alert(
+      'Choose language',
+      'English is currently active. Hindi, Kannada and Urdu support will be connected in the multilingual step.'
+    );
+  }
+
+  function showAccessibility() {
+    Alert.alert(
+      'Accessibility',
+      'Voice guidance, screen-reader support and larger-text controls will be connected here.'
+    );
+  }
+
+  function showHelp() {
+    Alert.alert(
+      'Help & Accessibility',
+      'SecureVote will provide guided voting instructions and accessibility support from this section.'
+    );
+  }
+
+  return (
+    <SafeAreaView style={styles.safeArea}>
+      <ScrollView
+        contentContainerStyle={styles.page}
+        showsVerticalScrollIndicator={false}
+      >
+        <View style={styles.content}>
+          <View style={styles.header}>
+            <View style={styles.brand}>
+              <View style={styles.brandShield}>
+                <Ionicons
+                  name="shield-checkmark"
+                  size={19}
+                  color="#FFFFFF"
+                />
+              </View>
+
+              <Text style={styles.brandName}>
+                SecureVote
+              </Text>
+            </View>
+
+            <View style={styles.headerActions}>
+              <Pressable
+                style={({ pressed }) => [
+                  styles.languageButton,
+                  pressed &&
+                    styles.headerButtonPressed,
+                ]}
+                onPress={showLanguages}
+                accessibilityRole="button"
+                accessibilityLabel="Select language"
+              >
+                <Ionicons
+                  name="globe-outline"
+                  size={16}
+                  color={colors.text}
+                />
+
+                <Text style={styles.languageText}>
+                  English
+                </Text>
+
+                <Ionicons
+                  name="chevron-down"
+                  size={14}
+                  color={colors.textMuted}
+                />
+              </Pressable>
+
+              <Pressable
+                style={({ pressed }) => [
+                  styles.accessibilityButton,
+                  pressed &&
+                    styles.headerButtonPressed,
+                ]}
+                onPress={showAccessibility}
+                accessibilityRole="button"
+                accessibilityLabel="Accessibility options"
+              >
+                <Ionicons
+                  name="accessibility-outline"
+                  size={21}
+                  color={colors.text}
+                />
+              </Pressable>
+            </View>
+          </View>
+
+          <Image
+            source={require(
+              './assets/secure-vote-hero.png'
+            )}
+            style={[
+              styles.heroImage,
+              { height: heroHeight },
+            ]}
+            resizeMode="contain"
+            accessibilityLabel="Secure ballot box with a verified ballot"
+          />
+
+          <Text style={styles.title}>
+            Secure voting made simple
+          </Text>
+
+          <Text style={styles.subtitle}>
+            Verify your identity, cast your vote
+            privately, and receive a secure
+            verification receipt.
+          </Text>
+
+          <Pressable
+            style={({ pressed }) => [
+              styles.primaryButton,
+              pressed && styles.primaryButtonPressed,
+            ]}
+            onPress={() =>
+              navigation.navigate('Login')
+            }
+            accessibilityRole="button"
+            accessibilityLabel="Voter Login"
+          >
+            <Ionicons
+              name="person-circle-outline"
+              size={28}
+              color="#FFFFFF"
+            />
+
+            <Text style={styles.primaryButtonText}>
+              Voter Login
+            </Text>
+          </Pressable>
+
+          <Pressable
+            style={({ pressed }) => [
+              styles.secondaryButton,
+              pressed &&
+                styles.secondaryButtonPressed,
+            ]}
+            onPress={() =>
+              navigation.navigate('Register')
+            }
+            accessibilityRole="button"
+            accessibilityLabel="New Voter Registration"
+          >
+            <Ionicons
+              name="person-add-outline"
+              size={23}
+              color={colors.primary}
+            />
+
+            <Text style={styles.secondaryButtonText}>
+              New Voter Registration
+            </Text>
+          </Pressable>
+
+          <View style={styles.assuranceList}>
+            <AssuranceCard
+              icon="people-outline"
+              iconColor={colors.green}
+              iconBackground="#E8F8EF"
+              dotColor={colors.green}
+              title="One eligible voter, one vote"
+            />
+
+            <AssuranceCard
+              icon="lock-closed-outline"
+              iconColor={colors.primary}
+              iconBackground="#EAF2FF"
+              dotColor={colors.primary}
+              title="Identity separated from vote choice"
+            />
+
+            <AssuranceCard
+              icon="shield-checkmark-outline"
+              iconColor={colors.orange}
+              iconBackground="#FFF0DF"
+              dotColor={colors.orange}
+              title="Protected against record alteration"
+              isLast
+            />
+          </View>
+
+          <Pressable
+            onPress={showHelp}
+            accessibilityRole="button"
+            accessibilityLabel="Help and Accessibility"
+          >
+            <View style={styles.helpRow}>
+              <Ionicons
+                name="help-circle-outline"
+                size={17}
+                color={colors.primary}
+              />
+
+              <Text style={styles.helpText}>
+                Help & Accessibility
+              </Text>
+            </View>
+          </Pressable>
+
+          <Text style={styles.footer}>
+            Academic prototype â€” not affiliated with
+            the Election Commission of India.
+          </Text>
+        </View>
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+function AssuranceCard({
+  icon,
+  iconColor,
+  iconBackground,
+  dotColor,
+  title,
+  isLast = false,
+}) {
+  return (
+    <View
+      style={[
+        styles.assuranceCard,
+        !isLast && styles.assuranceCardSpacing,
+      ]}
+    >
+      <View
+        style={[
+          styles.assuranceIcon,
+          { backgroundColor: iconBackground },
+        ]}
+      >
+        <Ionicons
+          name={icon}
+          size={22}
+          color={iconColor}
+        />
+      </View>
+
+      <Text style={styles.assuranceText}>
+        {title}
+      </Text>
+
+      <View
+        style={[
+          styles.assuranceDot,
+          { backgroundColor: dotColor },
+        ]}
+      />
+    </View>
+  );
+}
+
+export default function App() {
+  return (
+    <NavigationContainer theme={navigationTheme}>
+      <StatusBar
+        style="dark"
+        backgroundColor={colors.background}
+      />
+
+      <Stack.Navigator
+        initialRouteName="Landing"
+        screenOptions={{
+          headerStyle: {
+            backgroundColor: colors.surface,
+          },
+
+          headerTintColor: colors.text,
+
+          headerTitleStyle: {
+            color: colors.text,
+            fontWeight: '700',
+          },
+
+          headerShadowVisible: false,
+
+          contentStyle: {
+            backgroundColor: colors.background,
+          },
+        }}
+      >
+        <Stack.Screen
+          name="Landing"
+          component={LandingScreen}
+          options={{
+            headerShown: false,
+          }}
+        />
+
+        <Stack.Screen
+          name="Login"
+          component={LoginScreen}
+          options={{
+            headerShown: false,
+          }}
+        />
+
+        <Stack.Screen
+          name="Register"
+          component={RegisterScreen}
+          options={{
+            headerShown: false,
+          }}
+        />
+
+        <Stack.Screen
+          name="Dashboard"
+          component={DashboardScreen}
+          options={{
+            headerShown: false,
+            gestureEnabled: false,
+          }}
+        />
+
+        <Stack.Screen
+          name="Candidates"
+          component={CandidatesScreen}
+          options={{
+            headerShown: false,
+          }}
+        />
+
+        <Stack.Screen
+          name="ReviewVote"
+          component={ReviewVoteScreen}
+          options={{
+            headerShown: false,
+            gestureEnabled: false,
+          }}
+        />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+    backgroundColor: colors.background,
+  },
+
+  page: {
+    flexGrow: 1,
+    alignItems: 'center',
+    paddingBottom: 28,
+  },
+
+  content: {
+    width: '100%',
+    maxWidth: 520,
+    paddingHorizontal: 18,
+  },
+
+  header: {
+    minHeight: 66,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+
+  brand: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+
+  brandShield: {
+    width: 29,
+    height: 34,
+    borderRadius: 9,
+    backgroundColor: colors.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 9,
+  },
+
+  brandName: {
+    color: colors.text,
+    fontSize: 20,
+    fontWeight: '800',
+  },
+
+  headerActions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+
+  languageButton: {
+    minHeight: 38,
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 10,
+    paddingHorizontal: 10,
+    marginRight: 8,
+  },
+
+  languageText: {
+    color: colors.text,
+    fontSize: 12,
+    fontWeight: '500',
+    marginHorizontal: 6,
+  },
+
+  accessibilityButton: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: colors.surface,
+    borderWidth: 1,
+    borderColor: colors.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  headerButtonPressed: {
+    backgroundColor: '#F0F5FA',
+  },
+
+  heroImage: {
+    width: '100%',
+    marginTop: 2,
+    marginBottom: 2,
+  },
+
+  title: {
+    color: colors.text,
+    fontSize: 29,
+    fontWeight: '800',
+    textAlign: 'center',
+    marginTop: 2,
+    marginBottom: 8,
+  },
+
+  subtitle: {
+    color: colors.textMuted,
+    fontSize: 15,
+    lineHeight: 23,
+    textAlign: 'center',
+    paddingHorizontal: 14,
+    marginBottom: 22,
+  },
+
+  primaryButton: {
+    minHeight: 58,
+    backgroundColor: colors.primary,
+    borderRadius: 12,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 12,
+  },
+
+  primaryButtonPressed: {
+    backgroundColor: colors.primaryDark,
+  },
+
+  primaryButtonText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: '700',
+    marginLeft: 10,
+  },
+
+  secondaryButton: {
+    minHeight: 56,
+    backgroundColor: colors.surface,
+    borderRadius: 12,
+    borderWidth: 1.5,
+    borderColor: colors.primary,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 20,
+  },
+
+  secondaryButtonPressed: {
+    backgroundColor: '#EFF5FF',
+  },
+
+  secondaryButtonText: {
+    color: colors.primary,
+    fontSize: 15,
+    fontWeight: '700',
+    marginLeft: 10,
+  },
+
+  assuranceList: {
+    marginBottom: 18,
+  },
+
+  assuranceCard: {
+    minHeight: 58,
+    backgroundColor: colors.surface,
+    borderRadius: 11,
+    borderWidth: 1,
+    borderColor: '#E2E7EE',
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 13,
+  },
+
+  assuranceCardSpacing: {
+    marginBottom: 9,
+  },
+
+  assuranceIcon: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 12,
+  },
+
+  assuranceText: {
+    flex: 1,
+    color: colors.text,
+    fontSize: 13,
+    fontWeight: '700',
+  },
+
+  assuranceDot: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
+    marginLeft: 8,
+  },
+
+  helpRow: {
+    minHeight: 38,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+
+  helpText: {
+    color: colors.primary,
+    fontSize: 13,
+    fontWeight: '600',
+    textDecorationLine: 'underline',
+    marginLeft: 5,
+  },
+
+  footer: {
+    color: '#78899B',
+    fontSize: 10,
+    lineHeight: 16,
+    textAlign: 'center',
+    paddingHorizontal: 40,
+    marginTop: 2,
+  },
+});

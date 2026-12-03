@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "network": "localhost",
+  "rpcUrl": "http://127.0.0.1:8545",
+  "chainId": 31337,
+  "contractName": "SecureVoteBallotAnchor",
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "authority": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deploymentTransactionHash": "0x4e8d7534ca7639adba45d144c41f93fb74506b0b81bf45acf4521f3baa41f73f",
+  "deploymentBlockNumber": 1,
+  "blockchainTimestamp": "2026-10-07T04:09:39.000Z",
+  "artifact": "artifacts/contracts/SecureVoteBallotAnchor.sol/SecureVoteBallotAnchor.json",
+  "privacy": {
+    "voterIdentitiesStored": false,
+    "candidateChoicesStored": false,
+    "individualBallotsStored": false
+  }
+}

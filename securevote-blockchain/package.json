@@ -1,0 +1,17 @@
+{
+  "name": "securevote-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-preserving blockchain proof layer for SecureVote",
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test solidity",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.15",
+    "ethers": "^6.17.0",
+    "hardhat": "^3.15.0"
+  }
+}

@@ -1,0 +1,71 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ gesture navigation needs a deliberate swipe or double tap; never a single tap (1.460337ms)
+✔ hold confirms on release only; early release, movement, cancellation and multi-touch cannot confirm (0.195436ms)
+✔ confirmation authorization is single-use and cannot survive a changed context (0.184329ms)
+✔ every supported language includes practice, navigation, privacy and confirmation copy (162.212793ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ normal voice preference and controls remain intact outside the optional mode (339.168834ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ admin routes stop and exclude both app voice modes (255.128535ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reader mode prevents app speech and removes the custom gesture area (271.614818ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ spoken field navigation excludes secrets and activates the real input (263.716729ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ candidate navigation never selects; activation selects without casting (274.91212ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ direct cast button opens spoken review; separate confirmation sends exactly one request (290.998536ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ locked session or changed choice cancels a pending final confirmation (654.805905ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ exiting the mode cancels pending confirmation and restores the normal cast interaction (275.900088ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ practice never triggers application actions or writes voter data (162.45306ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ rendered hold area never submits at the timer: release submits once and pointer cancellation submits nothing (4383.915053ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ backgrounding cancels pending confirmation and app speech (298.329449ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ vibration is opt-in, can be disabled and does not run on admin routes (313.074212ms)
+✔ voting errors are spoken in gesture mode and Repeat repeats the error, not an unrelated field (480.897548ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ ring counts accepted checks; movement completion alone is not identity success (97.240508ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ server mismatch has retry, no Continue or fallback approval (59.191988ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ truthy nonboolean server result cannot approve a face (61.378774ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ two faces during a pending match discard late success and reset progress (53.079229ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ cancelled enrollment does not apply late server enrollment response (59.593495ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ backgrounding revokes a displayed match (77.369203ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ frozen video and ended camera require a new attempt (48.454923ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ dark capture gets specific guidance and cannot advance calibration (57.824079ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ camera permission denial offers retry without a start action (40.376813ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ navigation away stops the camera and invalidates the attempt (32.428196ms)
+✔ all seven languages provide complete face actions, recovery and directions (0.433616ms)
+✔ light measurement handles dark, overexposed, normal and missing pixels (0.153141ms)
+✔ attempt generation cannot reuse approvals across interruptions (0.081934ms)
+✔ word highlight uses actual offsets, rejects stale timing and supports Unicode (0.782602ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ rendered UI has one instruction, real progress and working listen/stop/help controls (11.591911ms)
+✔ unchanged backend rejects unrelated and mixed synthetic face descriptors (2.372725ms)
+✔ unchanged matching threshold rejects synthetic score below 0.72 (1.563542ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ first enrollment retains explicit consent and then runs the post-login comparison (52.728982ms)
+✔ separate mode speaks positioning even with normal guidance off and never calls the normal narrator (371.611804ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9104.8588

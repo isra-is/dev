@@ -1,0 +1,11 @@
+LOGIN-ONLY TRIAL VERIFICATION
+
+PASS: 10 component/source checks; no test failures.
+PASS: Three JS modules parse; local imports exist in the source fixture.
+PASS: Original LoginScreen restored byte-for-byte by removing only the new import and helper tag (original SHA-256 checked in tests).
+PASS: Only LoginScreen plus two new trial modules are in the payload.
+PASS: Both known ordinary-interface fixtures satisfy installation hashes.
+PASS: Rejected October 10/11 redesigns fail prerequisite hash checks.
+PASS: All delivered source hashes match the manifest.
+
+No Windows PowerShell execution, live phone layout/speech, server login or screen-reader end-to-end test was performed. Shared speech and platform controls were mocked in component tests. Translations need fluent-speaker review. This is a login/OTP trial, not completed blind access to the whole voting flow.

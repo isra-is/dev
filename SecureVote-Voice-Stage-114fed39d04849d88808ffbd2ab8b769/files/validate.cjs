@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path'),{createRequire}=require('module');const parser=createRequire(path.join(process.argv[2],'package.json'))('@babel/parser');for(const item of require('./manifest.json'))parser.parse(fs.readFileSync(path.join(__dirname,item.path),'utf8'),{sourceType:'module',plugins:['jsx']});console.log('All six voice update files parsed successfully.');

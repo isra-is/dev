@@ -1,0 +1,17 @@
+﻿{
+    "completed_at":  "2026-09-08T12:31:54.7534784+05:30",
+    "project_root":  "C:\\dev\\voting-app",
+    "backup_root":  "C:\\dev\\securevote-backups\\frontend-cleanup-step1-20260908-123146",
+    "report_root":  "C:\\dev\\securevote-reports\\frontend-cleanup-step1-20260908-123146",
+    "archived_items":  [
+                           ".venv",
+                           "candidate-feature-backup-20260830-225338",
+                           "SecureVote-Admin-Frontend-Step1.ps1",
+                           "step3b1_patch.js",
+                           "public\\face-embedding-test.html",
+                           "src\\theme.js"
+                       ],
+    "expo_doctor_passed":  true,
+    "web_export_passed":  true,
+    "active_source_deleted":  false
+}

@@ -1,0 +1,34 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ two faces then the sister alone never inherits voter approval (1.362719ms)
+✔ no face, stale camera, background invalidation and stale identity all block authorization (0.220257ms)
+✔ delayed verification and permits cannot cross an interruption or restart (0.335978ms)
+✔ a permission is discarded on a second face between final check and vote POST (0.241067ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ provider reproduces the reported two-face swap and requires a fresh server match after restart (117.908192ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ provider ignores a successful server reply arriving after two faces (41.701648ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ same face restores only after restart; periodic mismatches do not replace the original reference (42.41156ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ provider locks on frozen video and on backgrounding (74.73248ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ a final successful response cannot issue a usable permission after an interruption (38.292466ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ successful final check is usable once and contains no candidate information (64.698386ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ an old successful request cannot overwrite a restarted session (57.42981ms)
+✔ a camera mute and interruption during sample capture revoke identity immediately (70.484791ms)
+✔ all modified JavaScript parses and the vote guard runs after credential lookup immediately before POST (30.2048ms)
+✔ automatic capture returns three separate owned descriptors (9.614868ms)
+✔ multiple faces cannot yield accepted samples (3.762946ms)
+✔ very dark captures produce lighting guidance (7.738859ms)
+✔ cancelled camera session stops without capture (0.83737ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 864.480952

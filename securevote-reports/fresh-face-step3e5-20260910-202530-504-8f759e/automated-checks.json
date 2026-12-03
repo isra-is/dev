@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "FaceEnrollmentScreen.js JSX parsed",
+    "AdminEligibleVotersScreen.js JSX parsed",
+    "Consecutive voter comparisons request fresh descriptors while retaining model-download caching",
+    "Voter cleanup does not erase model-owned descriptors",
+    "First enrolment uses fresh extraction and preserves model-owned arrays",
+    "Owned buffers are independent; empty and malformed descriptors are rejected",
+    "Consecutive administrator photographs use fresh extraction and preserve model-owned arrays",
+    "Requests contain only model ID and descriptor, not photograph bytes",
+    "Previous missing-reference conflict guard remains effective"
+  ],
+  "limitation": "Mocked model inference and API responses verify code behaviour only. Real face matching accuracy and tolerance to appearance changes are not established."
+}

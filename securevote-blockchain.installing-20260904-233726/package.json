@@ -1,0 +1,15 @@
+{
+  "name": "securevote-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-preserving blockchain proof layer for SecureVote",
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test solidity",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "hardhat": "^3.15.0"
+  }
+}

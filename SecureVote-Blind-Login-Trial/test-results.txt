@@ -1,0 +1,26 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ inactive trial leaves ordinary guidance untouched; closing restores it (280.630659ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Next and keyboard enter only navigate; secrets never enter app speech (162.865378ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ only explicit Login calls existing submission, with duplicate activation blocked (70.765977ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ OTP starts at the code field, validates length, stays masked and is never spoken (83.89756ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ screen-reader users receive focusable controls without a competing app voice (100.948982ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ navigation blur stops narration, closes trial and restores previous off preference (57.87853ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ request in progress disables movement and never causes automatic submission (128.023001ms)
+✔ errors use fixed spoken help and typed input survives close/reopen (147.243909ms)
+✔ all seven languages include complete non-English guidance and no screen-reader setup demand (3.81225ms)
+✔ login integration is strictly additive: original authentication and UI source preserved (4.293607ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2369.783157

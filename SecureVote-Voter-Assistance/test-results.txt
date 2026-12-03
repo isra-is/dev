@@ -1,0 +1,60 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ all seven languages contain complete assistance copy (1.794276ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ admin and unknown routes cannot speak, including forced requests (232.208556ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ route transition stops speech immediately and clears repeat history (156.93772ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reader mode suppresses forced app speech and clears existing audio (140.174548ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ preference loading cannot overwrite a newer user choice (94.277251ms)
+✔ invalid saved preferences fail to the off state (0.912617ms)
+✔ next and previous skip disabled controls and never wrap at the end (0.220833ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ real page navigation focuses controls without submitting, selecting or speaking field values (158.320466ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ private selection needs confirmation and a changed choice cannot replay stale text (145.261ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ feedback is opt-in and never runs on admin routes (93.919391ms)
+✔ speech highlighting accepts actual engine start/end word boundaries (0.367004ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ hidden controls and background content behind a modal are excluded from navigation (136.176314ms)
+✔ native screen-reader detection silences app speech without disabling assistance (86.333325ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ ring counts accepted checks; movement completion alone is not identity success (94.987632ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ server mismatch has retry, no Continue or fallback approval (84.431092ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ truthy nonboolean server result cannot approve a face (72.810887ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ two faces during a pending match discard late success and reset progress (61.050551ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ cancelled enrollment does not apply late server enrollment response (68.17178ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ backgrounding revokes a displayed match (52.857285ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ frozen video and ended camera require a new attempt (49.795748ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ dark capture gets specific guidance and cannot advance calibration (63.439645ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ camera permission denial offers retry without a start action (54.239239ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ navigation away stops the camera and invalidates the attempt (56.227828ms)
+✔ all seven languages provide complete face actions, recovery and directions (0.62309ms)
+✔ light measurement handles dark, overexposed, normal and missing pixels (0.155394ms)
+✔ attempt generation cannot reuse approvals across interruptions (0.144788ms)
+✔ word highlight uses actual offsets, rejects stale timing and supports Unicode (0.886186ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ rendered UI has one instruction, real progress and working listen/stop/help controls (29.278996ms)
+✔ unchanged backend rejects unrelated and mixed synthetic face descriptors (3.438967ms)
+✔ unchanged matching threshold rejects synthetic score below 0.72 (1.616919ms)
+✔ first enrollment retains explicit consent and then runs the post-login comparison (59.636359ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1602.021388
