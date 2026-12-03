@@ -1,0 +1,17 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "src/screens/ReviewVoteScreen.js",
+        "new":  "67c08a8109d68c359d8a83bd540844f9463c2dd0e5f618a6bfb8761cb405ce70"
+    },
+    {
+        "existed":  true,
+        "path":  "src/security/SecureVotingSession.js",
+        "new":  "cd981214a3825065e424d7ed25c62d45a2e2353a73b4b094adaecb33afcee391"
+    },
+    {
+        "existed":  false,
+        "path":  "src/security/VotingCameraGuard.js",
+        "new":  "0c52f52ffd1c7247d784ad6978a6c1598071c4422b8aabb61af814eaf07e0dd2"
+    }
+]

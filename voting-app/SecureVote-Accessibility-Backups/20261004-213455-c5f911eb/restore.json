@@ -1,0 +1,17 @@
+﻿[
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BallotAccessibility.js",
+        "new":  "e59fc83dd40656d58ffa7ec32a123c5df80f63693da81975f621c6b94c27d93c"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ResultsScreen.js",
+        "new":  "60edb462c7b5aee3ba77403b78d798331befef9c4e85b277dd7a8f9dfe9004ad"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ReviewVoteScreen.js",
+        "new":  "c84dee5644ef07f2eba4ea2a46d499ce1110988e993e13f5d69a737bd244070b"
+    }
+]

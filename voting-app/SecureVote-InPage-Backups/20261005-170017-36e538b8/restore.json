@@ -1,0 +1,57 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "new":  "11ec31cd1c4c3933470ced2dfae07703d045c1a8111b35ae7775c456f0a57187"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/BallotAccessibility.js",
+        "new":  "e59fc83dd40656d58ffa7ec32a123c5df80f63693da81975f621c6b94c27d93c"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/EntryGuide.js",
+        "new":  "6515748b575c2e60bcd20739193dcc17caae47e77dd949d6b870c46778a2c77b"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/InPageReading.js",
+        "new":  "61595c53825800093c6ef52c8d8d674e5dd38afab888af4356a9415227151763"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/CandidatesScreen.js",
+        "new":  "232f840cab614cc07183b62b97cf0e0c278e67d2a5844dbb1a06866f25b97c79"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/DashboardScreen.js",
+        "new":  "2cf006371a89456048decddbb70ff9e9c2279e825211bda4185d6f69e924e556"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/FaceEnrollmentScreen.js",
+        "new":  "0cd1955357ed476b2eec23e3dea537a271211fb4c70dd9d2208726a263d6c09d"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/LoginScreen.js",
+        "new":  "938e8d8de1932e16d1d21b9a6625982cf0aa0983914fbae94e1411d402dfec59"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/RegisterScreen.js",
+        "new":  "9758f94cdc57b8d8f605523afc5107605847a8e52638634111c00302578712a6"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ResultsScreen.js",
+        "new":  "6defcc720f62bd8326bc167672b73de820f3b30656f487f7f8e86241cef7c56b"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ReviewVoteScreen.js",
+        "new":  "1434711ffb5104209cc48db41097cbb9558949c1472219e855ca6ec7f472b0af"
+    }
+]

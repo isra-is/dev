@@ -1,0 +1,20 @@
+﻿[
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindLoginTrial.js",
+        "before":  null,
+        "new":  "1a9bb37f544a60b107a9e215173c3ca11183a3c7a3b43d2272ce9341068b1350"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindLoginTrialCopy.js",
+        "before":  null,
+        "new":  "2990a345da29f2587d29e0112208c04ef1d9310962122624a43f59ff5193b34e"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/LoginScreen.js",
+        "before":  "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d",
+        "new":  "6ecc69c0adf1b287ce019f970034474b3b90300aa1782ff64254c55e44e48962"
+    }
+]

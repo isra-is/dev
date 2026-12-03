@@ -1,0 +1,9 @@
+const configuredApiUrl =
+  process.env.EXPO_PUBLIC_API_URL?.trim();
+
+const demoApiUrl =
+  'https://officials-side-blackberry-classical.trycloudflare.com';
+
+export const API = (
+  configuredApiUrl || demoApiUrl
+).replace(/\/+$/, '');

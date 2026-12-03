@@ -1,0 +1,77 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "App.js",
+        "new":  "7aca814bdd6c8cf39d990a4ff394597f152766b40366f60e79103808403d79a7"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "new":  "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/BallotAccessibility.js",
+        "new":  "e59fc83dd40656d58ffa7ec32a123c5df80f63693da81975f621c6b94c27d93c"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/CameraGuidance.js",
+        "new":  "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/EntryGuide.js",
+        "new":  "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/GuideCopy.js",
+        "new":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/InPageReading.js",
+        "new":  "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/CandidatesScreen.js",
+        "new":  "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/DashboardScreen.js",
+        "new":  "f9c1f03d0182d44c0bf66d283b39fde5f4799f30f687ee7f3ddce6c58a01b1fd"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/FaceEnrollmentScreen.js",
+        "new":  "f8237634a92329a4021cd12bdb08a26e152aa78bf79c8b7e6f7d3982df343034"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/LoginScreen.js",
+        "new":  "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/RegisterScreen.js",
+        "new":  "96c030b040f4e3beaa37ee52ee91061fa632faf3a7142dd3a8819f71fd6fb432"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ResultsScreen.js",
+        "new":  "26529b77aacd3dbbb542bede847a086c989876816e98ff20a767b436886e3f6c"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ReviewVoteScreen.js",
+        "new":  "5ea63dde179ed9c27a627945c2922b52e12928f62e4ba705f23afd426aefeabb"
+    },
+    {
+        "existed":  true,
+        "path":  "src/security/SecureVotingSession.js",
+        "new":  "95565875381531e726260b1f50198aadf14ca09731367f8c7ffcfd770a5d9d2b"
+    }
+]

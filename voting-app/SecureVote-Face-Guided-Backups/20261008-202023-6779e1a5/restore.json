@@ -1,0 +1,32 @@
+﻿[
+    {
+        "existed":  false,
+        "path":  "src/accessibility/FaceCheckCopy.js",
+        "before":  null,
+        "new":  "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/GuideCopy.js",
+        "before":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+        "new":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/GuidedFaceCheck.js",
+        "before":  null,
+        "new":  "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/FaceEnrollmentScreen.js",
+        "before":  "f8237634a92329a4021cd12bdb08a26e152aa78bf79c8b7e6f7d3982df343034",
+        "new":  "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685"
+    },
+    {
+        "existed":  false,
+        "path":  "src/security/FaceCheckPolicy.js",
+        "before":  null,
+        "new":  "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c"
+    }
+]

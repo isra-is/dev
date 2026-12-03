@@ -1,0 +1,142 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "App.js",
+        "before":  "7aca814bdd6c8cf39d990a4ff394597f152766b40366f60e79103808403d79a7",
+        "new":  "636faead2735190bf3ea9e3e21816986414514681afd299e77ef7a73ae4aef3a",
+        "payload":  "release/App.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "before":  "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d",
+        "new":  "fe5b83a194c68ca07df4a01398cb084715cbe5cc46bfc583b21289fec9710c26",
+        "payload":  "release/src/accessibility/AccessibilitySettings.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindCopy.js",
+        "before":  null,
+        "new":  "94c5a935914ee4234ca9986b519193d53475d12e6a0b9dbd54f40218e1641871",
+        "payload":  "release/src/accessibility/BlindCopy.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindGestureArea.js",
+        "before":  null,
+        "new":  "ef1cb1de6aa6b2430154a743d805efb1b9a8f7b674904905e6be2187cdbc08cd",
+        "payload":  "release/src/accessibility/BlindGestureArea.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindGuide.js",
+        "before":  null,
+        "new":  "6738e1b45476cfd9898c49c87ccbdfc37a1e4c5c6a4623e74b0af035f6bcfe71",
+        "payload":  "release/src/accessibility/BlindGuide.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindModeSetup.js",
+        "before":  null,
+        "new":  "75009c4e96c9fc8dc0c2ca1608853e23b8232c05351e0dbecc2ee73baef9fcea",
+        "payload":  "release/src/accessibility/BlindModeSetup.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/BlindPolicy.js",
+        "before":  null,
+        "new":  "d766034ae79a1f30759c75a775f990cf4dbf0d6dff91b2a7973a3df2015509a1",
+        "payload":  "release/src/accessibility/BlindPolicy.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/CameraGuidance.js",
+        "before":  "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699",
+        "new":  "fb7d204f387ca7cec90e0086639c39a120e0f5b3876ee43ae64e5da5b2dfc10e",
+        "payload":  "release/src/accessibility/CameraGuidance.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/EntryGuide.js",
+        "before":  "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad",
+        "new":  "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad",
+        "payload":  "release/src/accessibility/EntryGuide.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/FaceCheckCopy.js",
+        "before":  "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        "new":  "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        "payload":  "release/src/accessibility/FaceCheckCopy.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/GuideCopy.js",
+        "before":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+        "new":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+        "payload":  "release/src/accessibility/GuideCopy.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/GuidedFaceCheck.js",
+        "before":  "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+        "new":  "eb3e25723a4e6de0fbd12ff1f936fa5c754a8b2ece25f388458ae20f16d119fa",
+        "payload":  "release/src/accessibility/GuidedFaceCheck.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/InPageReading.js",
+        "before":  "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6",
+        "new":  "681654e254e056816b7944766bddef12f93eea4bcfc4bdb1b7909d95206b2a46",
+        "payload":  "release/src/accessibility/InPageReading.js"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/useBlindMode.js",
+        "before":  null,
+        "new":  "e4cc541bba330c89973e71c92de4b5dbbfcbd5c41d65fdd8965c4dbc7292f094",
+        "payload":  "release/src/accessibility/useBlindMode.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/CandidatesScreen.js",
+        "before":  "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6",
+        "new":  "257650f2edbf35cd96fcd1c9f084ec6f77c2a343a3ebdfd3f644e3fb59b9db55",
+        "payload":  "release/src/screens/CandidatesScreen.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/FaceEnrollmentScreen.js",
+        "before":  "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+        "new":  "d3df8ebae435dc4df7f62f54242658f24550e14e78c0b7c5ab3d6a33596d6685",
+        "payload":  "release/src/screens/FaceEnrollmentScreen.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/LoginScreen.js",
+        "before":  "1d6f1f59f98ea19ce44c9dc00e8d712a8ade01b4a342d3bddb55b966eb0d205d",
+        "new":  "ee1d4ffbafb14c365d6831a3f0775bd3ed8195c265457924e8e41b5935824f5c",
+        "payload":  "release/src/screens/LoginScreen.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/RegisterScreen.js",
+        "before":  "96c030b040f4e3beaa37ee52ee91061fa632faf3a7142dd3a8819f71fd6fb432",
+        "new":  "5caf727253a5f5cfd91807d5bafc8b8898ffb03460a6c89fa8d9289414eb6202",
+        "payload":  "release/src/screens/RegisterScreen.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/ReviewVoteScreen.js",
+        "before":  "8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68",
+        "new":  "454b381e83df9897c775bd86175a016e5750487b1e241b33a2fa25e671aaf3e4",
+        "payload":  "variants/8c4338b4e2d36248d6a8bedcc0d86ac4386554ab1ab8919005644449d2065a68/ReviewVoteScreen.js"
+    },
+    {
+        "existed":  true,
+        "path":  "src/security/FaceCheckPolicy.js",
+        "before":  "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+        "new":  "5f8631a0e889f819f3abdbde415a0f292b8ae9379ab86ae984e093ef55d61b3c",
+        "payload":  "release/src/security/FaceCheckPolicy.js"
+    }
+]

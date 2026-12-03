@@ -1,0 +1,140 @@
+﻿[
+    {
+        "existed":  true,
+        "path":  "App.js",
+        "before":  "7aca814bdd6c8cf39d990a4ff394597f152766b40366f60e79103808403d79a7",
+        "new":  "123cc174062649d67e53b547543e5805689f6b569f971f4567939a4296c1ebc7"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/candidates.mp4",
+        "before":  null,
+        "new":  "a01360175b2b0dd2f4c34c1f20ed1adc52b1e5b44060d6e868cdae349716349e"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/face.mp4",
+        "before":  null,
+        "new":  "aae36a979120c9aea000f263834287bcf5246ebfb88d12d19cceca547fabb7a2"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/login.mp4",
+        "before":  null,
+        "new":  "e49756539ccb8da3ae8e48d461a09a73a30ed0463a1763929e7ea911defc3367"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/otp.mp4",
+        "before":  null,
+        "new":  "774b79fc9108d5545b3cdda9dd0bff4960da3df277fa1aec0c3b1b78858ab8d5"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/receipt.mp4",
+        "before":  null,
+        "new":  "ecbebbfd412da1b8c6f51184c05585064ab9cc27043dbf33052dcf5bcb428ab2"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/register.mp4",
+        "before":  null,
+        "new":  "91f6b2b9561678ef8502634798483a3ed7cb220c37e0d8a998bad9183039b1ff"
+    },
+    {
+        "existed":  false,
+        "path":  "public/tutorial/review.mp4",
+        "before":  null,
+        "new":  "3ea57118a3dd613f0528b75421f1bb0428fef64e04ed0408d8196375296205e3"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/AccessibilitySettings.js",
+        "before":  "3fb6fe94914e7ae97cd0e96b6a7bd519315556f6fff25489386934c71e07061d",
+        "new":  "ffa36bf9175d2594e92ece6f4986fb39b79318e3dbffd0a36dd50fa52d0ef2ab"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/CameraGuidance.js",
+        "before":  "62e915769b89f3a84ea2de85f6bc76b7147e0092dd4af30fd702704030ce8699",
+        "new":  "f93646fe596be6b24aa89615d8b52725bbd7bd8391d008750cf72f8495210f1f"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/EntryGuide.js",
+        "before":  "2668d89aa29de1c359f3440e87467a878ea5fa8b47a153a1ae6e6a9a8ea388ad",
+        "new":  "cfa298a7a65e1abf192e8b7c237f276027a1953b981b076cb00cf5c4a042c08e"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/FaceCheckCopy.js",
+        "before":  "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158",
+        "new":  "78833a828757f44e7e075abb5a2567e496c7be9e11a19cd2787d8bb608e16158"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/GuideCopy.js",
+        "before":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046",
+        "new":  "dc0535e9a03681702e05f42cb342ca96ccd3d00ca2956fdc54fecbd726de3046"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/GuidedFaceCheck.js",
+        "before":  "8585019c1a6a35b2e52d79f1815e7a8fc11083bed665d6b7bb3d6b5b91dd5e5d",
+        "new":  "4b3b5c41e945427f97c3c7a9e8f959669da99665c59e747b665f75d4fd5199ec"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/InPageReading.js",
+        "before":  "166542b6142bc0d87ea6be33daec95544ed2e2faed9774975378dd7d572950a6",
+        "new":  "0ca1fc6378431466327970a9edd07a0aeb84adde1de7432bf42bfd2760d8815c"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/NarrationPlan.js",
+        "before":  null,
+        "new":  "494aa9cef3dc6044d9eb5d4d2125cc1fa83249ed176de73cc977f2471530d2d4"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/SimpleHelpCopy.js",
+        "before":  null,
+        "new":  "b146b4b097a51ddf80ccc930a5d2ab00ea7e067c7a4d40ab96d29c9cd5f0be60"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/SimpleHelpPanel.js",
+        "before":  null,
+        "new":  "7e8487b5bba7333b6a51172e3843554fd6610a9d7c9839071c34cc88dfcc0552"
+    },
+    {
+        "existed":  true,
+        "path":  "src/accessibility/VoiceEngine.js",
+        "before":  "fe391c95cea49c6532c6e302d8881287155655eb1e4c318cb0ec8b613453cead",
+        "new":  "0fbbca7103d4b39bcc97ad153f2a96a592dd60a4e8a1e1a7df19edd839a20374"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/VoterAssistanceCopy.js",
+        "before":  null,
+        "new":  "8ff59537473c7992cb18b7dc7efef30aa3c1ee915d6113848fcf4b50af302013"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/VoterAssistancePolicy.js",
+        "before":  null,
+        "new":  "c4cc926bf1d208197549ea9a439a89d532b9b4d3a6338868d414c1f5b6391555"
+    },
+    {
+        "existed":  false,
+        "path":  "src/accessibility/useVoterAssistance.js",
+        "before":  null,
+        "new":  "1cdf6022c4610ac813283d6fd47f228ab928875caa1cec5cf5d1af44fce8115f"
+    },
+    {
+        "existed":  true,
+        "path":  "src/screens/CandidatesScreen.js",
+        "before":  "f3f3d261716c51b65961b3e6298a0eee33a66dc9f443d4eda8001877a27fe2e6",
+        "new":  "b267865e4e7d5d0bca1b03072e76f7f9f4ff605b71db189dca5b37cae5574fd9"
+    }
+]
